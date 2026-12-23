@@ -1,0 +1,356 @@
+Ano;Código da Área;Área de Avaliação;Grau Acadêmico;Código da IES;Nome da IES¹;Sigla da IES ¹;Organização Acadêmica ¹;Categoria Administrativa ²;Código do Curso;Modalidade de Ensino;Código do Município;Município do Curso;Sigla da UF;Nº de Concluintes Inscritos;Nº  de Concluintes Participantes;Total de Concluinte  Igual ou Acima do Padrão;Percentual de Concluintes Igual ou Acima do Padrão;Conceito Enade (Faixa);CEBAS
+2026;12;MEDICINA;Bacharelado;3588;Afya Centro Universitario da Bahia;-;Centro Universitario;Privada com fins lucrativos;1199575;1;2927408;Salvador;BA;110;110;69;0,627;3;Não
+2026;12;MEDICINA;Bacharelado;2571;Afya Centro Universitario de Itaperuna;Afya Itaperuna;Centro Universitario;Privada com fins lucrativos;1184432;1;3302205;Itaperuna;RJ;106;103;57;0,553;2;Não
+2026;12;MEDICINA;Bacharelado;4256;Afya Centro Universitario de Montes Claros;Afya Montes Claros;Centro Universitario;Privada com fins lucrativos;107666;1;3143302;Montes Claros;MG;51;51;47;0,922;5;Não
+2026;12;MEDICINA;Bacharelado;1519;Afya Centro Universitario de Pato Branco;Afya Pato Branco;Centro Universitario;Privada com fins lucrativos;1390309;1;4118501;Pato Branco;PR;89;89;69;0,775;4;Não
+2026;12;MEDICINA;Bacharelado;1599;Afya Centro Universitario de São João del-Rei;Afya SJ del-Rei;Centro Universitario;Privada com fins lucrativos;1185025;1;3162500;São João del Rei;MG;56;54;31;0,574;2;Não
+2026;12;MEDICINA;Bacharelado;1414;Afya Centro Universitario São Lucas;Afya São Lucas;Centro Universitario;Privada com fins lucrativos;85652;1;1100205;Porto Velho;RO;82;77;50;0,649;3;Não
+2026;12;MEDICINA;Bacharelado;4530;Afya Centro Universitario UNIMA;Afya UNIMA;Centro Universitario;Privada com fins lucrativos;1200578;1;2704302;Maceió;AL;76;76;55;0,724;3;Não
+2026;12;MEDICINA;Bacharelado;1563;AFYA CENTRO UNIVERSITARIO UNINOVAFAPI - PI;AFYA UNINOVAFAPI;Centro Universitario;Privada com fins lucrativos;72669;1;2211001;Teresina;PI;182;182;113;0,621;3;Não
+2026;12;MEDICINA;Bacharelado;4849;Afya Centro Universitario UNITPAC ;Afya UNITPAC ;Centro Universitario;Privada com fins lucrativos;99476;1;1702109;Araguaína;TO;69;67;47;0,701;3;Não
+2026;12;MEDICINA;Bacharelado;2082;Afya Faculdade de Ciencias Medicas da Paraiba;AFYA PARAIBA;Faculdade;Privada com fins lucrativos;72667;1;2507507;João Pessoa;PB;168;167;111;0,665;3;Não
+2026;12;MEDICINA;Bacharelado;24547;Afya Faculdade de Ciencias Medicas de Cruzeiro do Sul;AFYA CRUZEIRO DO SUL;Faculdade;Privada com fins lucrativos;1487391;1;1200203;Cruzeiro do Sul;AC;48;48;39;0,813;4;Não
+2026;12;MEDICINA;Bacharelado;22104;Afya Faculdade de Ciencias Medicas de Guanambi;Afya Guanambi;Faculdade;Privada com fins lucrativos;1408509;1;2911709;Guanambi;BA;56;54;39;0,722;3;Não
+2026;12;MEDICINA;Bacharelado;1669;Afya Faculdade de Ciencias Medicas de Ipatinga;AFYA IPATINGA;Faculdade;Privada com fins lucrativos;71859;1;3131307;Ipatinga;MG;61;61;48;0,787;4;Não
+2026;12;MEDICINA;Bacharelado;22088;Afya Faculdade de Ciencias Medicas de Itabuna;AFYA ITABUNA;Faculdade;Privada com fins lucrativos;1399616;1;2914802;Itabuna;BA;99;98;52;0,531;2;Não
+2026;12;MEDICINA;Bacharelado;22514;Afya Faculdade de Ciencias Medicas de Jaboatão dos Guararapes ;AFYA JABOATÃO;Faculdade;Privada com fins lucrativos;1408505;1;2607901;Jaboatão dos Guararapes;PE;80;80;50;0,625;3;Não
+2026;12;MEDICINA;Bacharelado;13040;Afya Faculdade de Ciencias Medicas de Maraba;Afya Maraba;Faculdade;Privada com fins lucrativos;1050663;1;1504208;Marabá;PA;96;96;66;0,688;3;Não
+2026;12;MEDICINA;Bacharelado;16728;AFYA Faculdade de Ciencias Medicas de Palmas;AFYA PALMAS;Faculdade;Privada com fins lucrativos;5000812;1;1721000;Palmas;TO;109;109;57;0,523;2;Não
+2026;12;MEDICINA;Bacharelado;24550;AFYA FACULDADE DE CIENCIAS MEDICAS DE SANTA INES;AFYA SANTA INES;Faculdade;Privada com fins lucrativos;1487290;1;2109908;Santa Inês;MA;52;52;32;0,615;3;Não
+2026;12;MEDICINA;Bacharelado;17498;Afya Faculdade de Ciencias Medicas de Vitoria da Conquista;Afya FCM VIC;Faculdade;Privada com fins lucrativos;1179189;1;2933307;Vitória da Conquista;BA;123;121;71;0,587;2;Não
+2026;12;MEDICINA;Bacharelado;284;Afya Faculdade de Medicina de Itajuba;Afya Itajuba;Faculdade;Privada com fins lucrativos;6711;1;3132404;Itajubá;MG;90;87;51;0,586;2;Não
+2026;12;MEDICINA;Bacharelado;17565;Afya Faculdade de Parnaiba; Afya Parnaiba;Faculdade;Privada sem fins lucrativos;1180318;1;2207702;Parnaíba;PI;55;55;38;0,691;3;Não
+2026;12;MEDICINA;Bacharelado;5544;Afya Faculdade de Porto Nacional;Afya Porto Nacional;Faculdade;Privada com fins lucrativos;72767;1;1718204;Porto Nacional;TO;109;106;47;0,443;2;Não
+2026;12;MEDICINA;Bacharelado;2918;Afya Faculdade de Redencão;Afya Redencão;Faculdade;Privada com fins lucrativos;1421013;1;1506138;Redenção;PA;111;109;79;0,725;3;Não
+2026;12;MEDICINA;Bacharelado;472;Afya Universidade Unigranrio;UNIGRANRIO;Universidade;Privada com fins lucrativos;18605;1;3301702;Duque de Caxias;RJ;152;141;55;0,39;1;Não
+2026;12;MEDICINA;Bacharelado;472;Afya Universidade Unigranrio;UNIGRANRIO;Universidade;Privada com fins lucrativos;75821;1;3304557;Rio de Janeiro;RJ;79;79;51;0,646;3;Não
+2026;12;MEDICINA;Bacharelado;1573;CENTRO UNIVERSITARIO ALFREDO NASSER;UNIFAN;Centro Universitario;Privada com fins lucrativos;5001294;1;5201405;Aparecida de Goiânia;GO;36;31;10;0,323;1;Não
+2026;12;MEDICINA;Bacharelado;1087;CENTRO UNIVERSITARIO APARICIO CARVALHO;FIMCA;Centro Universitario;Privada com fins lucrativos;72675;1;1100205;Porto Velho;RO;91;86;39;0,453;2;Não
+2026;12;MEDICINA;Bacharelado;1080;CENTRO UNIVERSITARIO ARTHUR SA EARP NETO;UNIFASE;Centro Universitario;Comunitária/Confessional;9772;1;3303906;Petrópolis;RJ;111;111;94;0,847;4;Sim
+2026;12;MEDICINA;Bacharelado;1336;CENTRO UNIVERSITARIO ASSIS GURGACZ;FAG;Centro Universitario;Privada sem fins lucrativos;108882;1;4104808;Cascavel;PR;129;129;94;0,729;3;Não
+2026;12;MEDICINA;Bacharelado;2579;CENTRO UNIVERSITARIO ATENAS;UniAtenas;Centro Universitario;Privada com fins lucrativos;90059;1;3147006;Paracatu;MG;176;175;136;0,777;4;Não
+2026;12;MEDICINA;Bacharelado;138;CENTRO UNIVERSITARIO BARÃO DE MAUA;CBM;Centro Universitario;Privada sem fins lucrativos;19850;1;3543402;Ribeirão Preto;SP;66;66;48;0,727;3;Não
+2026;12;MEDICINA;Bacharelado;5511;CENTRO UNIVERSITARIO CAMPO REAL;;Centro Universitario;Privada com fins lucrativos;1399484;1;4109401;Guarapuava;PR;71;71;49;0,69;3;Não
+2026;12;MEDICINA;Bacharelado;4522;CENTRO UNIVERSITARIO CATOLICO SALESIANO AUXILIUM;UNISALESIANO;Centro Universitario;Privada sem fins lucrativos;1399486;1;3502804;Araçatuba;SP;58;56;33;0,589;2;Sim
+2026;12;MEDICINA;Bacharelado;621;CENTRO UNIVERSITARIO CESMAC;CESMAC;Centro Universitario;Privada sem fins lucrativos;1184325;1;2704302;Maceió;AL;75;74;60;0,811;4;Não
+2026;12;MEDICINA;Bacharelado;2147;Centro Universitario CEUNI - FAMETRO;CEUNI-FAMETRO;Centro Universitario;Privada com fins lucrativos;1385538;1;1302603;Manaus;AM;164;164;75;0,457;2;Não
+2026;12;MEDICINA;Bacharelado;1294;Centro Universitario das Americas;CAM;Centro Universitario;Privada com fins lucrativos;1190280;1;3550308;São Paulo;SP;74;73;44;0,603;3;Não
+2026;12;MEDICINA;Bacharelado;217;CENTRO UNIVERSITARIO DAS FACULDADES ASSOCIADAS DE ENSINO - FAE;UNIFAE;Centro Universitario;Especial;1295813;1;3549102;São João da Boa Vista;SP;52;52;25;0,481;2;Não
+2026;12;MEDICINA;Bacharelado;1292;Centro Universitario de Adamantina;FAI;Centro Universitario;Especial;1322329;1;3500105;Adamantina;SP;94;94;36;0,383;1;Não
+2026;12;MEDICINA;Bacharelado;349;CENTRO UNIVERSITARIO DE BELO HORIZONTE;UNI-BH;Centro Universitario;Privada com fins lucrativos;100688;1;3106200;Belo Horizonte;MG;164;164;91;0,555;2;Não
+2026;12;MEDICINA;Bacharelado;402;CENTRO UNIVERSITARIO DE BRASILIA;UNICEUB;Centro Universitario;Privada sem fins lucrativos;1135207;1;5300108;Brasília;DF;84;83;64;0,771;4;Não
+2026;12;MEDICINA;Bacharelado;87;CENTRO UNIVERSITARIO DE BRUSQUE;UNIFEBE;Centro Universitario;Privada sem fins lucrativos;5001450;1;4202909;Brusque;SC;49;49;32;0,653;3;Não
+2026;12;MEDICINA;Bacharelado;3966;CENTRO UNIVERSITARIO DE CARATINGA;UNEC;Centro Universitario;Privada sem fins lucrativos;50662;1;3113404;Caratinga;MG;60;60;30;0,5;2;Sim
+2026;12;MEDICINA;Bacharelado;824;CENTRO UNIVERSITARIO DE GOIATUBA;UNICERRADO;Centro Universitario;Especial;1445016;1;5209101;Goiatuba;GO;123;107;59;0,551;2;Não
+2026;12;MEDICINA;Bacharelado;1490;CENTRO UNIVERSITARIO DE JAGUARIUNA;UniFAJ;Centro Universitario;Privada com fins lucrativos;1258023;1;3524709;Jaguariúna;SP;68;68;57;0,838;4;Não
+2026;12;MEDICINA;Bacharelado;352;CENTRO UNIVERSITARIO DE JOÃO PESSOA;UNIPE;Centro Universitario;Privada com fins lucrativos;1190667;1;2507507;João Pessoa;PB;151;151;80;0,53;2;Não
+2026;12;MEDICINA;Bacharelado;4396;CENTRO UNIVERSITARIO DE MINEIROS;UNIFIMES;Centro Universitario;Especial;1330031;1;5213103;Mineiros;GO;73;73;48;0,658;3;Não
+2026;12;MEDICINA;Bacharelado;4396;CENTRO UNIVERSITARIO DE MINEIROS;UNIFIMES;Centro Universitario;Especial;1421100;1;5221403;Trindade;GO;38;38;24;0,632;3;Não
+2026;12;MEDICINA;Bacharelado;3304;CENTRO UNIVERSITARIO DE PATOS;UNIFIP;Centro Universitario;Privada com fins lucrativos;1191415;1;2510808;Patos;PB;36;36;30;0,833;4;Não
+2026;12;MEDICINA;Bacharelado;3371;CENTRO UNIVERSITARIO DE PATOS DE MINAS;UNIPAM;Centro Universitario;Privada sem fins lucrativos;108014;1;3148004;Patos de Minas;MG;96;96;81;0,844;4;Não
+2026;12;MEDICINA;Bacharelado;1356;CENTRO UNIVERSITARIO DE SANTA FE DO SUL;UNIFUNEC;Centro Universitario;Especial;1483773;1;3546603;Santa Fé do Sul;SP;62;61;36;0,59;2;Não
+2026;12;MEDICINA;Bacharelado;490;CENTRO UNIVERSITARIO DE VALENCA;UNIFAA;Centro Universitario;Privada sem fins lucrativos;9996;1;3306107;Valença;RJ;116;116;94;0,81;4;Sim
+2026;12;MEDICINA;Bacharelado;794;CENTRO UNIVERSITARIO DE VARZEA GRANDE;UNIVAG;Centro Universitario;Privada sem fins lucrativos;5001033;1;5108402;Várzea Grande;MT;68;68;63;0,926;5;Não
+2026;12;MEDICINA;Bacharelado;489;CENTRO UNIVERSITARIO DE VOLTA REDONDA;UNIFOA;Centro Universitario;Privada sem fins lucrativos;9988;1;3306305;Volta Redonda;RJ;67;67;50;0,746;3;Não
+2026;12;MEDICINA;Bacharelado;1559;CENTRO UNIVERSITARIO DO ESPIRITO SANTO UNESC;UNESC;Centro Universitario;Privada sem fins lucrativos;72663;1;3201506;Colatina;ES;109;109;82;0,752;4;Não
+2026;12;MEDICINA;Bacharelado;792;CENTRO UNIVERSITARIO DO ESTADO DO PARA;CESUPA;Centro Universitario;Privada sem fins lucrativos;98506;1;1501402;Belém;PA;85;84;66;0,786;4;Não
+2026;12;MEDICINA;Bacharelado;1600;Centro Universitario do Norte de Minas;Uninorte Minas;Centro Universitario;Privada com fins lucrativos;86288;1;3143302;Montes Claros;MG;96;95;60;0,632;3;Não
+2026;12;MEDICINA;Bacharelado;5439;CENTRO UNIVERSITARIO DO PLANALTO CENTRAL APPARECIDO DOS SANTOS;UNICEPLAC;Centro Universitario;Privada com fins lucrativos;51835;1;5300108;Brasília;DF;93;92;62;0,674;3;Não
+2026;12;MEDICINA;Bacharelado;1270;CENTRO UNIVERSITARIO ESTACIO DE RIBEIRÃO PRETO;ESTACIO RIBEIRÃO PRE;Centro Universitario;Privada com fins lucrativos;1185903;1;3543402;Ribeirão Preto;SP;41;41;27;0,659;3;Não
+2026;12;MEDICINA;Bacharelado;1107;Centro Universitario Estacio do Ceara;Estacio Ceara;Centro Universitario;Privada com fins lucrativos;1498936;1;2311306;Quixadá;CE;32;32;17;0,531;2;Não
+2026;12;MEDICINA;Bacharelado;2961;Centro Universitario Estacio do Pantanal;Unipantanal;Centro Universitario;Privada com fins lucrativos;1457707;1;5102504;Cáceres;MT;19;19;10;0,526;2;Não
+2026;12;MEDICINA;Bacharelado;1113;CENTRO UNIVERSITARIO EURO-AMERICANO;UNIEURO;Centro Universitario;Privada com fins lucrativos;1419799;1;5300108;Brasília;DF;64;63;49;0,778;4;Não
+2026;12;MEDICINA;Bacharelado;1734;Centro Universitario Facid Wyden;UNIFACID WYDEN;Centro Universitario;Privada com fins lucrativos;79007;1;2211001;Teresina;PI;86;83;59;0,711;3;Não
+2026;12;MEDICINA;Bacharelado;1334;CENTRO UNIVERSITARIO FACISA;UNIFACISA;Centro Universitario;Privada com fins lucrativos;90483;1;2504009;Campina Grande;PB;108;108;105;0,972;5;Não
+2026;12;MEDICINA;Bacharelado;12430;Centro Universitario FAMESC;UniFAMESC;Centro Universitario;Privada com fins lucrativos;1166567;1;3300605;Bom Jesus do Itabapoana;RJ;59;59;34;0,576;2;Não
+2026;12;MEDICINA;Bacharelado;1913;CENTRO UNIVERSITARIO FAMINAS;UNIFAMINAS;Centro Universitario;Privada com fins lucrativos;1163738;1;3143906;Muriaé;MG;37;35;31;0,886;4;Não
+2026;12;MEDICINA;Bacharelado;3194;Centro Universitario FAMINAS Belo Horizonte;FAMINAS BH;Centro Universitario;Privada com fins lucrativos;1029204;1;3106200;Belo Horizonte;MG;116;116;88;0,759;4;Não
+2026;12;MEDICINA;Bacharelado;2023;Centro Universitario FG;UNIFG;Centro Universitario;Privada com fins lucrativos;5001314;1;2911709;Guanambi;BA;59;59;43;0,729;3;Não
+2026;12;MEDICINA;Bacharelado;224;Centro Universitario FMABC;FMABC;Centro Universitario;Privada sem fins lucrativos;5909;1;3547809;Santo André;SP;120;120;95;0,792;4;Não
+2026;12;MEDICINA;Bacharelado;1362;Centro Universitario Governador Ozanam Coelho;UNIFAGOC;Centro Universitario;Privada com fins lucrativos;1190621;1;3169901;Ubá;MG;34;34;30;0,882;4;Não
+2026;12;MEDICINA;Bacharelado;19512;Centro Universitario Imepac - Araguari;;Centro Universitario;Privada com fins lucrativos;84352;1;3103504;Araguari;MG;63;63;56;0,889;4;Não
+2026;12;MEDICINA;Bacharelado;1430;CENTRO UNIVERSITARIO INGA;UNINGA;Centro Universitario;Privada com fins lucrativos;5000931;1;4115200;Maringá;PR;77;77;49;0,636;3;Não
+2026;12;MEDICINA;Bacharelado;2111;CENTRO UNIVERSITARIO INTA;UNINTA;Centro Universitario;Comunitária/Confessional;1173014;1;2312908;Sobral;CE;112;107;61;0,57;2;Sim
+2026;12;MEDICINA;Bacharelado;2111;CENTRO UNIVERSITARIO INTA;UNINTA;Centro Universitario;Comunitária/Confessional;1534087;1;2306405;Itapipoca;CE;27;27;20;0,741;3;Sim
+2026;12;MEDICINA;Bacharelado;1078;CENTRO UNIVERSITARIO INTEGRADO DE CAMPO MOURÃO;INTEGRADO;Centro Universitario;Privada com fins lucrativos;1399480;1;4104303;Campo Mourão;PR;138;105;69;0,657;3;Não
+2026;12;MEDICINA;Bacharelado;226;CENTRO UNIVERSITARIO LUSIADA;UNILUS;Centro Universitario;Privada sem fins lucrativos;5920;1;3548500;Santos;SP;105;105;68;0,648;3;Sim
+2026;12;MEDICINA;Bacharelado;2835;CENTRO UNIVERSITARIO MAURICIO DE NASSAU;UNINASSAU;Centro Universitario;Privada com fins lucrativos;1108786;1;2611606;Recife;PE;138;138;106;0,768;4;Não
+2026;12;MEDICINA;Bacharelado;1227;CENTRO UNIVERSITARIO MAURICIO DE NASSAU DE BARREIRAS;UNINASSAU;Centro Universitario;Privada sem fins lucrativos;5001341;1;2903201;Barreiras;BA;49;49;37;0,755;4;Não
+2026;12;MEDICINA;Bacharelado;1917;CENTRO UNIVERSITARIO MAURICIO DE NASSAU DE CACOAL;UNINASSAU;Centro Universitario;Privada com fins lucrativos;98409;1;1100049;Cacoal;RO;35;35;24;0,686;3;Não
+2026;12;MEDICINA;Bacharelado;11645;Centro Universitario Mauricio de Nassau de Vilhena;Uninassau;Centro Universitario;Privada com fins lucrativos;1427420;1;1100304;Vilhena;RO;48;47;25;0,532;2;Não
+2026;12;MEDICINA;Bacharelado;2123;CENTRO UNIVERSITARIO MAX PLANCK;UniMAX;Centro Universitario;Privada com fins lucrativos;1258021;1;3520509;Indaiatuba;SP;81;81;54;0,667;3;Não
+2026;12;MEDICINA;Bacharelado;4450;CENTRO UNIVERSITARIO METROPOLITANO DA AMAZONIA;UNIFAMAZ;Centro Universitario;Privada com fins lucrativos;1171609;1;1501402;Belém;PA;60;60;44;0,733;3;Não
+2026;12;MEDICINA;Bacharelado;1244;Centro Universitario Multivix Vitoria;;Centro Universitario;Privada com fins lucrativos;86356;1;3205309;Vitória;ES;58;56;49;0,875;4;Não
+2026;12;MEDICINA;Bacharelado;60;CENTRO UNIVERSITARIO MUNICIPAL DE FRANCA;UNI-FACEF;Centro Universitario;Especial;1314146;1;3516200;Franca;SP;67;67;60;0,896;4;Não
+2026;12;MEDICINA;Bacharelado;5215;CENTRO UNIVERSITARIO PADRE ALBINO;;Centro Universitario;Privada sem fins lucrativos;10222;1;3511102;Catanduva;SP;112;111;86;0,775;4;Não
+2026;12;MEDICINA;Bacharelado;80;CENTRO UNIVERSITARIO PARA O DESENVOLVIMENTO DO ALTO VALE DO ITAJAI;UNIDAVI;Centro Universitario;Comunitária/Confessional;1385521;1;4214805;Rio do Sul;SC;36;35;28;0,8;4;Sim
+2026;12;MEDICINA;Bacharelado;308;CENTRO UNIVERSITARIO PRESIDENTE ANTONIO CARLOS;UNIPAC;Centro Universitario;Privada sem fins lucrativos;65924;1;3136702;Juiz de Fora;MG;73;73;35;0,479;2;Não
+2026;12;MEDICINA;Bacharelado;2158;Centro Universitario Santa Maria;Unifsm;Centro Universitario;Privada com fins lucrativos;1104264;1;2503704;Cajazeiras;PB;41;41;30;0,732;3;Não
+2026;12;MEDICINA;Bacharelado;737;CENTRO UNIVERSITARIO SÃO CAMILO;SAO CAMILO;Centro Universitario;Comunitária/Confessional;100958;1;3550308;São Paulo;SP;95;95;81;0,853;4;Sim
+2026;12;MEDICINA;Bacharelado;480;CENTRO UNIVERSITARIO SERRA DOS ORGÃOS;UNIFESO;Centro Universitario;Privada sem fins lucrativos;9805;1;3305802;Teresópolis;RJ;75;75;51;0,68;3;Não
+2026;12;MEDICINA;Bacharelado;3337;Centro Universitario Tecnologico de Teresina UNI-CET;UNI*CET;Centro Universitario;Privada com fins lucrativos;1108367;1;2211001;Teresina;PI;52;50;35;0,7;3;Não
+2026;12;MEDICINA;Bacharelado;1984;Centro Universitario Unifacig;;Centro Universitario;Privada com fins lucrativos;1193264;1;3139409;Manhuaçu;MG;36;36;26;0,722;3;Não
+2026;12;MEDICINA;Bacharelado;1883;CENTRO UNIVERSITARIO UNIME;UNIME;Centro Universitario;Privada com fins lucrativos;1178524;1;2919207;Lauro de Freitas;BA;104;104;73;0,702;3;Não
+2026;12;MEDICINA;Bacharelado;2132;CENTRO UNIVERSITARIO UNINORTE;;Centro Universitario;Privada com fins lucrativos;1193275;1;1200401;Rio Branco;AC;45;43;25;0,581;2;Não
+2026;12;MEDICINA;Bacharelado;4846;Centro Universitario Vertice;UNIVERTIX;Centro Universitario;Privada com fins lucrativos;1188900;1;3140902;Matipó;MG;122;122;91;0,746;3;Não
+2026;12;MEDICINA;Bacharelado;1461;Centro Universitario Zarns - Salvador;ZARNS SALVADOR;Centro Universitario;Privada com fins lucrativos;78256;1;2927408;Salvador;BA;166;166;117;0,705;3;Não
+2026;12;MEDICINA;Bacharelado;1854;CLARETIANO - CENTRO UNIVERSITARIO;;Centro Universitario;Comunitária/Confessional;1399483;1;3543907;Rio Claro;SP;51;51;31;0,608;3;Sim
+2026;12;MEDICINA;Bacharelado;534;ESCOLA BAHIANA DE MEDICINA E SAUDE PUBLICA;EBMSP;Faculdade;Privada sem fins lucrativos;11114;1;2927408;Salvador;BA;143;142;132;0,93;5;Não
+2026;12;MEDICINA;Bacharelado;501;ESCOLA SUPERIOR DE CIENCIAS DA SANTA CASA DE MISERICORDIA DE VITORIA;EMESCAM;Faculdade;Privada sem fins lucrativos;10224;1;3205309;Vitória;ES;67;67;59;0,881;4;Não
+2026;12;MEDICINA;Bacharelado;22093;Faculdade AGES de Medicina;Faculdade AGES;Faculdade;Privada com fins lucrativos;1399615;1;2917508;Jacobina;BA;48;48;37;0,771;4;Não
+2026;12;MEDICINA;Bacharelado;24443;Faculdade AGES de Medicina de Irece;Faculdade AGES;Faculdade;Privada com fins lucrativos;1483759;1;2914604;Irecê;BA;50;49;33;0,673;3;Não
+2026;12;MEDICINA;Bacharelado;22197;FACULDADE ATENAS PASSOS;;Faculdade;Privada com fins lucrativos;1408507;1;3147907;Passos;MG;114;114;80;0,702;3;Não
+2026;12;MEDICINA;Bacharelado;22194;FACULDADE ATENAS SETE LAGOAS;;Faculdade;Privada com fins lucrativos;1399617;1;3167202;Sete Lagoas;MG;82;82;57;0,695;3;Não
+2026;12;MEDICINA;Bacharelado;24471;FACULDADE ATENAS VALENCA;;Faculdade;Privada com fins lucrativos;1484883;1;2932903;Valença;BA;46;46;30;0,652;3;Não
+2026;12;MEDICINA;Bacharelado;23318;FACULDADE BRASILEIRA DE CACHOEIRO;;Faculdade;Privada com fins lucrativos;1438629;1;3201209;Cachoeiro de Itapemirim;ES;99;98;80;0,816;4;Não
+2026;12;MEDICINA;Bacharelado;3533;FACULDADE CERES;FACERES;Faculdade;Privada com fins lucrativos;5000981;1;3549805;São José do Rio Preto;SP;42;42;35;0,833;4;Não
+2026;12;MEDICINA;Bacharelado;14892;FACULDADE DE CIENCIAS DA SAUDE DE BARRETOS DR. PAULO PRATA;FACISB;Faculdade;Privada com fins lucrativos;1109361;1;3505500;Barretos;SP;77;77;74;0,961;5;Não
+2026;12;MEDICINA;Bacharelado;415;FACULDADE DE CIENCIAS MEDICAS DA SANTA CASA SÃO PAULO;FCMSCSP;Faculdade;Privada sem fins lucrativos;8554;1;3550308;São Paulo;SP;173;172;163;0,948;5;Não
+2026;12;MEDICINA;Bacharelado;351;FACULDADE DE CIENCIAS MEDICAS DE MINAS GERAIS;FCMMG;Faculdade;Privada sem fins lucrativos;7676;1;3106200;Belo Horizonte;MG;222;221;209;0,946;5;Não
+2026;12;MEDICINA;Bacharelado;17887;Faculdade de Ciencias Medicas de São Jose dos Campos;;Faculdade;Privada com fins lucrativos;1363536;1;3549904;São José dos Campos;SP;60;60;49;0,817;4;Não
+2026;12;MEDICINA;Bacharelado;22121;Faculdade de Ciencias Medicas de Tres Rios;FCM/TR;Faculdade;Privada com fins lucrativos;1408504;1;3306008;Três Rios;RJ;37;37;25;0,676;3;Não
+2026;12;MEDICINA;Bacharelado;2843;FACULDADE DE CIENCIAS MEDICAS E DA SAUDE DE JUIZ DE FORA;FCMS/JF;Faculdade;Privada com fins lucrativos;74594;1;3136702;Juiz de Fora;MG;61;61;57;0,934;5;Não
+2026;12;MEDICINA;Bacharelado;4431;FACULDADE DE ENFERMAGEM NOVA ESPERANCA DE MOSSORO - FACENE/RN;FACENE/RN;Faculdade;Privada com fins lucrativos;1192047;1;2408003;Mossoró;RN;69;68;39;0,574;2;Não
+2026;12;MEDICINA;Bacharelado;68;FACULDADE DE FILOSOFIA CIENCIAS E LETRAS DE PENAPOLIS;FAFIPE;Faculdade;Privada sem fins lucrativos;1453564;1;3537305;Penápolis;SP;54;53;21;0,396;1;Não
+2026;12;MEDICINA;Bacharelado;24446;Faculdade de Medicina de Acailandia;FAMEAC;Faculdade;Privada com fins lucrativos;1483765;1;2100055;Açailândia;MA;17;17;11;0,647;3;Não
+2026;12;MEDICINA;Bacharelado;307;FACULDADE DE MEDICINA DE BARBACENA;FAME;Faculdade;Privada sem fins lucrativos;7105;1;3105608;Barbacena;MG;71;71;41;0,577;2;Não
+2026;12;MEDICINA;Bacharelado;506;FACULDADE DE MEDICINA DE CAMPOS;FMC;Faculdade;Privada sem fins lucrativos;10289;1;3301009;Campos dos Goytacazes;RJ;70;70;50;0,714;3;Não
+2026;12;MEDICINA;Bacharelado;93;FACULDADE DE MEDICINA DE JUNDIAI;FMJ;Faculdade;Pública Municipal;4082;1;3525904;Jundiaí;SP;118;118;105;0,89;4;Não
+2026;12;MEDICINA;Bacharelado;431;FACULDADE DE MEDICINA DE MARILIA;FAMEMA;Faculdade;Pública Estadual;8960;1;3529005;Marília;SP;82;82;74;0,902;5;Não
+2026;12;MEDICINA;Bacharelado;16879;Faculdade de Medicina de Olinda;FMO;Faculdade;Privada com fins lucrativos;1168313;1;2609600;Olinda;PE;192;192;77;0,401;2;Não
+2026;12;MEDICINA;Bacharelado;149;FACULDADE DE MEDICINA DE SÃO JOSE DO RIO PRETO;FAMERP;Faculdade;Pública Estadual;4720;1;3549805;São José do Rio Preto;SP;79;79;77;0,975;5;Não
+2026;12;MEDICINA;Bacharelado;24687;FACULDADE DE MEDICINA ESTACIO DE CASTANHAL;ESTACIO FMEC;Faculdade;Privada com fins lucrativos;1497536;1;1502400;Castanhal;PA;38;38;24;0,632;3;Não
+2026;12;MEDICINA;Bacharelado;1547;FACULDADE DE MEDICINA ESTACIO DE JUAZEIRO DO NORTE;ESTACIO FMJ;Faculdade;Privada com fins lucrativos;37304;1;2307304;Juazeiro do Norte;CE;58;58;43;0,741;3;Não
+2026;12;MEDICINA;Bacharelado;1995;FACULDADE DE MEDICINA NOVA ESPERANCA;FAMENE;Faculdade;Privada com fins lucrativos;72681;1;2507507;João Pessoa;PB;101;100;52;0,52;2;Não
+2026;12;MEDICINA;Bacharelado;2636;FACULDADE DINAMICA DO VALE DO PIRANGA;FADIP;Faculdade;Privada com fins lucrativos;1189607;1;3152105;Ponte Nova;MG;23;23;13;0,565;2;Não
+2026;12;MEDICINA;Bacharelado;22076;Faculdade Estacio de Alagoinhas;;Faculdade;Privada com fins lucrativos;1399614;1;2900702;Alagoinhas;BA;36;36;23;0,639;3;Não
+2026;12;MEDICINA;Bacharelado;24509;FACULDADE ESTACIO DE CANINDE;ESTACIO CANINDE;Faculdade;Privada com fins lucrativos;1486822;1;2302800;Canindé;CE;19;19;12;0,632;3;Não
+2026;12;MEDICINA;Bacharelado;22191;Faculdade Estacio de Jaragua do Sul;Estacio Jaragua;Faculdade;Privada com fins lucrativos;1408508;1;4208906;Jaraguá do Sul;SC;40;38;25;0,658;3;Não
+2026;12;MEDICINA;Bacharelado;22202;Faculdade Estacio de Juazeiro;EstacioJuazeiro;Faculdade;Privada com fins lucrativos;1399618;1;2918407;Juazeiro;BA;92;92;73;0,793;4;Não
+2026;12;MEDICINA;Bacharelado;353;FACULDADE EVANGELICA MACKENZIE DO PARANA;FEMPAR;Faculdade;Privada sem fins lucrativos;7705;1;4106902;Curitiba;PR;61;57;49;0,86;4;Sim
+2026;12;MEDICINA;Bacharelado;790;Faculdade Israelita de Ciencias da Saude Albert Einstein;FICSAE;Faculdade;Privada sem fins lucrativos;1317634;1;3550308;São Paulo;SP;56;56;55;0,982;5;Não
+2026;12;MEDICINA;Bacharelado;2058;FACULDADE METROPOLITANA;UNNESA;Faculdade;Privada com fins lucrativos;1184060;1;1100205;Porto Velho;RO;104;103;52;0,505;2;Não
+2026;12;MEDICINA;Bacharelado;4198;Faculdade Morgana Potrich;FAMP;Faculdade;Privada com fins lucrativos;5001300;1;5213103;Mineiros;GO;70;70;42;0,6;3;Não
+2026;12;MEDICINA;Bacharelado;1876;FACULDADE MUNICIPAL PROFESSOR FRANCO MONTORO DE MOGI GUACU;FMPFM;Faculdade;Pública Municipal;1518495;1;3530706;Mogi Guaçu;SP;45;45;34;0,756;4;Não
+2026;12;MEDICINA;Bacharelado;24457;Faculdade Paraiso Araripina;FAP;Faculdade;Privada com fins lucrativos;1516731;1;2601102;Araripina;PE;41;41;30;0,732;3;Não
+2026;12;MEDICINA;Bacharelado;3615;FACULDADE PERNAMBUCANA DE SAUDE;FPS;Faculdade;Comunitária/Confessional;87537;1;2611606;Recife;PE;102;86;71;0,826;4;Não
+2026;12;MEDICINA;Bacharelado;22059;Faculdade Pitagoras de Medicina de Eunapolis;;Faculdade;Privada com fins lucrativos;1399619;1;2910727;Eunápolis;BA;51;51;37;0,725;3;Não
+2026;12;MEDICINA;Bacharelado;434;FACULDADE SANTA MARCELINA;FASM;Faculdade;Privada sem fins lucrativos;1136509;1;3550308;São Paulo;SP;90;89;74;0,831;4;Sim
+2026;12;MEDICINA;Bacharelado;2368;FACULDADE SÃO LEOPOLDO MANDIC;;Faculdade;Privada com fins lucrativos;1184047;1;3509502;Campinas;SP;149;149;113;0,758;4;Não
+2026;12;MEDICINA;Bacharelado;22096;FACULDADE SÃO LEOPOLDO MANDIC DE ARARAS;SLMANDIC-ARARAS;Faculdade;Privada com fins lucrativos;1390311;1;3503307;Araras;SP;3;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;192;FACULDADE SOUZA MARQUES;FSM;Faculdade;Privada sem fins lucrativos;5345;1;3304557;Rio de Janeiro;RJ;165;162;128;0,79;4;Sim
+2026;12;MEDICINA;Bacharelado;1664;FACULDADE UNIBH DE VESPASIANO;;Faculdade;Privada com fins lucrativos;66361;1;3171204;Vespasiano;MG;79;79;52;0,658;3;Não
+2026;12;MEDICINA;Bacharelado;24488;Faculdade Unicesumar de Corumba;;Faculdade;Privada com fins lucrativos;1485621;1;5003207;Corumbá;MS;28;28;13;0,464;2;Não
+2026;12;MEDICINA;Bacharelado;23454;Faculdade Zarns - Itumbiara;;Faculdade;Privada com fins lucrativos;1465625;1;5211503;Itumbiara;GO;54;54;42;0,778;4;Não
+2026;12;MEDICINA;Bacharelado;1420;FACULDADES DE DRACENA;;Faculdade;Privada sem fins lucrativos;1487491;1;3514403;Dracena;SP;52;48;32;0,667;3;Não
+2026;12;MEDICINA;Bacharelado;2632;FACULDADES INTEGRADAS DO EXTREMO SUL DA BAHIA;UNESULBAHIA;Faculdade;Privada com fins lucrativos;1257548;1;2910727;Eunápolis;BA;27;27;19;0,704;3;Não
+2026;12;MEDICINA;Bacharelado;2787;FACULDADES PEQUENO PRINCIPE;FPP;Faculdade;Privada sem fins lucrativos;1192237;1;4106902;Curitiba;PR;52;52;45;0,865;4;Não
+2026;12;MEDICINA;Bacharelado;4504;FUNDACÃO UNIVERSIDADE FEDERAL DA GRANDE DOURADOS;UFGD;Universidade;Pública Federal;21542;1;5003702;Dourados;MS;31;31;19;0,613;3;Não
+2026;12;MEDICINA;Bacharelado;717;FUNDACÃO UNIVERSIDADE FEDERAL DE CIENCIAS DA SAUDE DE PORTO ALEGRE;UFCSPA;Universidade;Pública Federal;16236;1;4314902;Porto Alegre;RS;88;88;82;0,932;5;Não
+2026;12;MEDICINA;Bacharelado;699;FUNDACÃO UNIVERSIDADE FEDERAL DE RONDONIA;UNIR;Universidade;Pública Federal;51699;1;1100205;Porto Velho;RO;21;21;15;0,714;3;Não
+2026;12;MEDICINA;Bacharelado;5322;FUNDACÃO UNIVERSIDADE FEDERAL DO PAMPA - UNIPAMPA;UNIPAMPA;Universidade;Pública Federal;1342449;1;4322400;Uruguaiana;RS;30;30;25;0,833;4;Não
+2026;12;MEDICINA;Bacharelado;3849;FUNDACÃO UNIVERSIDADE FEDERAL DO TOCANTINS;UFT;Universidade;Pública Federal;113504;1;1721000;Palmas;TO;58;58;40;0,69;3;Não
+2026;12;MEDICINA;Bacharelado;3984;FUNDACÃO UNIVERSIDADE FEDERAL DO VALE DO SÃO FRANCISCO;UNIVASF;Universidade;Pública Federal;85586;1;2611101;Petrolina;PE;30;30;27;0,9;5;Não
+2026;12;MEDICINA;Bacharelado;3984;FUNDACÃO UNIVERSIDADE FEDERAL DO VALE DO SÃO FRANCISCO;UNIVASF;Universidade;Pública Federal;1202588;1;2924009;Paulo Afonso;BA;2;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;881;INSTITUTO MUNICIPAL DE ENSINO SUPERIOR DE ASSIS;IMESA;Faculdade;Especial;1338858;1;3504008;Assis;SP;41;41;26;0,634;3;Não
+2026;12;MEDICINA;Bacharelado;19;PONTIFICIA UNIVERSIDADE CATOLICA DE CAMPINAS;PUC-CAMPINAS;Universidade;Comunitária/Confessional;1629;1;3509502;Campinas;SP;68;68;52;0,765;4;Sim
+2026;12;MEDICINA;Bacharelado;527;PONTIFICIA UNIVERSIDADE CATOLICA DE GOIAS;PUC GOIAS;Universidade;Comunitária/Confessional;84408;1;5208707;Goiânia;GO;79;77;60;0,779;4;Sim
+2026;12;MEDICINA;Bacharelado;338;PONTIFICIA UNIVERSIDADE CATOLICA DE MINAS GERAIS;PUC MINAS;Universidade;Comunitária/Confessional;1108281;1;3106705;Betim;MG;75;75;57;0,76;4;Não
+2026;12;MEDICINA;Bacharelado;338;PONTIFICIA UNIVERSIDADE CATOLICA DE MINAS GERAIS;PUC MINAS;Universidade;Comunitária/Confessional;1399488;1;3118601;Contagem;MG;48;48;41;0,854;4;Não
+2026;12;MEDICINA;Bacharelado;338;PONTIFICIA UNIVERSIDADE CATOLICA DE MINAS GERAIS;PUC MINAS;Universidade;Comunitária/Confessional;1399489;1;3151800;Poços de Caldas;MG;54;54;37;0,685;3;Não
+2026;12;MEDICINA;Bacharelado;546;PONTIFICIA UNIVERSIDADE CATOLICA DE SÃO PAULO;PUCSP;Universidade;Comunitária/Confessional;11233;1;3552205;Sorocaba;SP;95;95;74;0,779;4;Não
+2026;12;MEDICINA;Bacharelado;10;PONTIFICIA UNIVERSIDADE CATOLICA DO PARANA;PUCPR;Universidade;Comunitária/Confessional;868;1;4106902;Curitiba;PR;90;90;85;0,944;5;Sim
+2026;12;MEDICINA;Bacharelado;10;PONTIFICIA UNIVERSIDADE CATOLICA DO PARANA;PUCPR;Universidade;Comunitária/Confessional;1059179;1;4113700;Londrina;PR;49;49;39;0,796;4;Sim
+2026;12;MEDICINA;Bacharelado;21;PONTIFICIA UNIVERSIDADE CATOLICA DO RIO GRANDE DO SUL;PUCRS;Universidade;Comunitária/Confessional;1879;1;4314902;Porto Alegre;RS;106;106;93;0,877;4;Sim
+2026;12;MEDICINA;Bacharelado;1046;UNIÃO DAS FACULDADES DOS GRANDES LAGOS;UNILAGO;Faculdade;Privada sem fins lucrativos;5000980;1;3549805;São José do Rio Preto;SP;170;157;59;0,376;1;Não
+2026;12;MEDICINA;Bacharelado;15032;UNIVERSIDADE ALTO VALE DO RIO DO PEIXE;UNIARP;Universidade;Privada sem fins lucrativos;1427370;1;4203006;Caçador;SC;101;60;35;0,583;2;Sim
+2026;12;MEDICINA;Bacharelado;671;UNIVERSIDADE ANHANGUERA;UNIDERP;Universidade;Privada com fins lucrativos;39415;1;5002704;Campo Grande;MS;109;108;63;0,583;2;Não
+2026;12;MEDICINA;Bacharelado;466;UNIVERSIDADE ANHEMBI MORUMBI;UAM;Universidade;Privada com fins lucrativos;100956;1;3550308;São Paulo;SP;270;269;120;0,446;2;Não
+2026;12;MEDICINA;Bacharelado;466;UNIVERSIDADE ANHEMBI MORUMBI;UAM;Universidade;Privada com fins lucrativos;1399477;1;3538709;Piracicaba;SP;156;154;76;0,494;2;Não
+2026;12;MEDICINA;Bacharelado;466;UNIVERSIDADE ANHEMBI MORUMBI;UAM;Universidade;Privada com fins lucrativos;1408259;1;3549904;São José dos Campos;SP;207;206;89;0,432;2;Não
+2026;12;MEDICINA;Bacharelado;2383;Universidade Atitus;Atitus;Universidade;Privada com fins lucrativos;1188127;1;4314100;Passo Fundo;RS;83;83;58;0,699;3;Não
+2026;12;MEDICINA;Bacharelado;319;UNIVERSIDADE BRASIL;UB;Universidade;Privada com fins lucrativos;65114;1;3515509;Fernandópolis;SP;109;109;60;0,55;2;Não
+2026;12;MEDICINA;Bacharelado;403;UNIVERSIDADE CATOLICA DE BRASILIA;UCB;Universidade;Comunitária/Confessional;48854;1;5300108;Brasília;DF;92;92;83;0,902;5;Sim
+2026;12;MEDICINA;Bacharelado;18;UNIVERSIDADE CATOLICA DE PELOTAS;UCPEL;Universidade;Comunitária/Confessional;1518;1;4314407;Pelotas;RS;156;156;100;0,641;3;Sim
+2026;12;MEDICINA;Bacharelado;11;UNIVERSIDADE CATOLICA DE PERNAMBUCO;UNICAP;Universidade;Comunitária/Confessional;1200712;1;2611606;Recife;PE;54;54;39;0,722;3;Não
+2026;12;MEDICINA;Bacharelado;1196;UNIVERSIDADE CESUMAR;UNICESUMAR;Universidade;Privada com fins lucrativos;5000930;1;4115200;Maringá;PR;206;205;157;0,766;4;Não
+2026;12;MEDICINA;Bacharelado;823;UNIVERSIDADE CEUMA;UNICEUMA;Universidade;Privada sem fins lucrativos;59174;1;2111300;São Luís;MA;93;92;50;0,543;2;Não
+2026;12;MEDICINA;Bacharelado;823;UNIVERSIDADE CEUMA;UNICEUMA;Universidade;Privada sem fins lucrativos;1192188;1;2105302;Imperatriz;MA;66;65;47;0,723;3;Não
+2026;12;MEDICINA;Bacharelado;1895;UNIVERSIDADE CHRISTUS;UNICHRISTUS;Universidade;Privada com fins lucrativos;90084;1;2304400;Fortaleza;CE;238;221;189;0,855;4;Não
+2026;12;MEDICINA;Bacharelado;417;UNIVERSIDADE CIDADE DE SÃO PAULO;UNICID;Universidade;Privada com fins lucrativos;57402;1;3550308;São Paulo;SP;175;175;121;0,691;3;Não
+2026;12;MEDICINA;Bacharelado;3151;UNIVERSIDADE COMUNITARIA DA REGIÃO DE CHAPECO;UNOCHAPECO;Universidade;Comunitária/Confessional;90847;1;4204202;Chapecó;SC;48;48;41;0,854;4;Sim
+2026;12;MEDICINA;Bacharelado;81;UNIVERSIDADE DA REGIÃO DE JOINVILLE;UNIVILLE;Universidade;Comunitária/Confessional;20058;1;4209102;Joinville;SC;46;45;40;0,889;4;Não
+2026;12;MEDICINA;Bacharelado;124;UNIVERSIDADE DE ARARAQUARA;UNIARA;Universidade;Privada sem fins lucrativos;87941;1;3503208;Araraquara;SP;65;64;36;0,563;2;Não
+2026;12;MEDICINA;Bacharelado;2;UNIVERSIDADE DE BRASILIA;UNB;Universidade;Pública Federal;140;1;5300108;Brasília;DF;23;23;21;0,913;5;Não
+2026;12;MEDICINA;Bacharelado;13;UNIVERSIDADE DE CAXIAS DO SUL;UCS;Universidade;Comunitária/Confessional;1107;1;4305108;Caxias do Sul;RS;51;51;49;0,961;5;Não
+2026;12;MEDICINA;Bacharelado;780;UNIVERSIDADE DE CUIABA;UNIC/UNIME;Universidade;Privada com fins lucrativos;18472;1;5103403;Cuiabá;MT;87;87;63;0,724;3;Não
+2026;12;MEDICINA;Bacharelado;555;UNIVERSIDADE DE FORTALEZA;UNIFOR;Universidade;Privada sem fins lucrativos;93001;1;2304400;Fortaleza;CE;98;96;79;0,823;4;Sim
+2026;12;MEDICINA;Bacharelado;496;UNIVERSIDADE DE FRANCA;UNIFRAN;Universidade;Privada sem fins lucrativos;5000933;1;3516200;Franca;SP;87;87;66;0,759;4;Não
+2026;12;MEDICINA;Bacharelado;750;UNIVERSIDADE DE GURUPI;UnirG;Universidade;Especial;57852;1;1709500;Gurupi;TO;55;55;38;0,691;3;Não
+2026;12;MEDICINA;Bacharelado;1128;UNIVERSIDADE DE ITAUNA;UI;Universidade;Privada sem fins lucrativos;107766;1;3133808;Itaúna;MG;50;50;33;0,66;3;Sim
+2026;12;MEDICINA;Bacharelado;420;UNIVERSIDADE DE MARILIA;UNIMAR;Universidade;Privada com fins lucrativos;8698;1;3529005;Marília;SP;179;178;125;0,702;3;Não
+2026;12;MEDICINA;Bacharelado;521;UNIVERSIDADE DE MOGI DAS CRUZES;UMC;Universidade;Privada com fins lucrativos;10591;1;3530607;Mogi das Cruzes;SP;96;96;66;0,688;3;Não
+2026;12;MEDICINA;Bacharelado;20;UNIVERSIDADE DE PASSO FUNDO;UPF;Universidade;Comunitária/Confessional;1725;1;4314100;Passo Fundo;RS;57;57;51;0,895;4;Sim
+2026;12;MEDICINA;Bacharelado;409;UNIVERSIDADE DE PERNAMBUCO;UPE;Universidade;Pública Estadual;8437;1;2611606;Recife;PE;69;68;65;0,956;5;Não
+2026;12;MEDICINA;Bacharelado;409;UNIVERSIDADE DE PERNAMBUCO;UPE;Universidade;Pública Estadual;1183958;1;2606002;Garanhuns;PE;32;32;31;0,969;5;Não
+2026;12;MEDICINA;Bacharelado;409;UNIVERSIDADE DE PERNAMBUCO;UPE;Universidade;Pública Estadual;1276878;1;2613909;Serra Talhada;PE;17;16;15;0,938;5;Não
+2026;12;MEDICINA;Bacharelado;208;UNIVERSIDADE DE RIBEIRÃO PRETO;UNAERP;Universidade;Privada sem fins lucrativos;18447;1;3543402;Ribeirão Preto;SP;91;90;79;0,878;4;Sim
+2026;12;MEDICINA;Bacharelado;208;UNIVERSIDADE DE RIBEIRÃO PRETO;UNAERP;Universidade;Privada sem fins lucrativos;1427419;1;3518701;Guarujá;SP;64;63;41;0,651;3;Sim
+2026;12;MEDICINA;Bacharelado;3974;UNIVERSIDADE DE RIO VERDE;FESURV;Universidade;Especial;1178672;1;5218805;Rio Verde;GO;72;72;50;0,694;3;Não
+2026;12;MEDICINA;Bacharelado;3974;UNIVERSIDADE DE RIO VERDE;FESURV;Universidade;Especial;1321864;1;5201405;Aparecida de Goiânia;GO;75;74;57;0,77;4;Não
+2026;12;MEDICINA;Bacharelado;3974;UNIVERSIDADE DE RIO VERDE;FESURV;Universidade;Especial;1342536;1;5208608;Goianésia;GO;74;74;43;0,581;2;Não
+2026;12;MEDICINA;Bacharelado;3974;UNIVERSIDADE DE RIO VERDE;FESURV;Universidade;Especial;1477973;1;5208004;Formosa;GO;75;74;46;0,622;3;Não
+2026;12;MEDICINA;Bacharelado;295;UNIVERSIDADE DE SANTA CRUZ DO SUL;UNISC;Universidade;Comunitária/Confessional;91399;1;4316808;Santa Cruz do Sul;RS;39;39;32;0,821;4;Sim
+2026;12;MEDICINA;Bacharelado;55;UNIVERSIDADE DE SÃO PAULO;USP;Universidade;Pública Estadual;2918;1;3550308;São Paulo;SP;173;167;160;0,958;5;Não
+2026;12;MEDICINA;Bacharelado;55;UNIVERSIDADE DE SÃO PAULO;USP;Universidade;Pública Estadual;1404416;1;3506003;Bauru;SP;61;61;58;0,951;5;Não
+2026;12;MEDICINA;Bacharelado;55;UNIVERSIDADE DE SÃO PAULO;USP;Universidade;Pública Estadual;5000841;1;3543402;Ribeirão Preto;SP;106;106;101;0,953;5;Não
+2026;12;MEDICINA;Bacharelado;665;UNIVERSIDADE DE TAUBATE;UNITAU;Universidade;Especial;15343;1;3554102;Taubaté;SP;66;66;49;0,742;3;Não
+2026;12;MEDICINA;Bacharelado;143;UNIVERSIDADE DE UBERABA;UNIUBE;Universidade;Privada sem fins lucrativos;20360;1;3170107;Uberaba;MG;80;80;59;0,738;3;Sim
+2026;12;MEDICINA;Bacharelado;140;UNIVERSIDADE DE VASSOURAS;UNIVASSOURAS;Universidade;Privada sem fins lucrativos;4503;1;3306206;Vassouras;RJ;129;129;102;0,791;4;Não
+2026;12;MEDICINA;Bacharelado;441;UNIVERSIDADE DO CONTESTADO;UNC;Universidade;Especial;1399287;1;4210100;Mafra;SC;35;35;12;0,343;1;Não
+2026;12;MEDICINA;Bacharelado;27103;UNIVERSIDADE DO DISTRITO FEDERAL;UnDF;Universidade;Pública Estadual;58412;1;5300108;Brasília;DF;86;86;83;0,965;5;Não
+2026;12;MEDICINA;Bacharelado;40;UNIVERSIDADE DO ESTADO DA BAHIA;UNEB;Universidade;Pública Estadual;1187646;1;2927408;Salvador;BA;53;48;35;0,729;3;Não
+2026;12;MEDICINA;Bacharelado;719;Universidade do Estado de Mato Grosso Carlos Alberto Reyes Maldonado - UNEMAT;UNEMAT;Universidade;Pública Estadual;1188849;1;5102504;Cáceres;MT;1;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;1036;UNIVERSIDADE DO ESTADO DE MINAS GERAIS;UEMG;Universidade;Pública Estadual;1334344;1;3147907;Passos;MG;29;29;22;0,759;4;Não
+2026;12;MEDICINA;Bacharelado;3172;UNIVERSIDADE DO ESTADO DO AMAZONAS;UEA;Universidade;Pública Estadual;60660;1;1302603;Manaus;AM;76;76;54;0,711;3;Não
+2026;12;MEDICINA;Bacharelado;38;UNIVERSIDADE DO ESTADO DO PARA;UEPA;Universidade;Pública Estadual;2392;1;1501402;Belém;PA;54;53;48;0,906;5;Não
+2026;12;MEDICINA;Bacharelado;38;UNIVERSIDADE DO ESTADO DO PARA;UEPA;Universidade;Pública Estadual;101228;1;1506807;Santarém;PA;21;21;13;0,619;3;Não
+2026;12;MEDICINA;Bacharelado;38;UNIVERSIDADE DO ESTADO DO PARA;UEPA;Universidade;Pública Estadual;1272168;1;1504208;Marabá;PA;24;23;15;0,652;3;Não
+2026;12;MEDICINA;Bacharelado;547;UNIVERSIDADE DO ESTADO DO RIO DE JANEIRO;UERJ;Universidade;Pública Estadual;11316;1;3304557;Rio de Janeiro;RJ;102;102;87;0,853;4;Não
+2026;12;MEDICINA;Bacharelado;71;UNIVERSIDADE DO ESTADO DO RIO GRANDE DO NORTE;UERN;Universidade;Pública Estadual;72417;1;2408003;Mossoró;RN;25;25;22;0,88;4;Não
+2026;12;MEDICINA;Bacharelado;482;UNIVERSIDADE DO EXTREMO SUL CATARINENSE;UNESC;Universidade;Comunitária/Confessional;38071;1;4204608;Criciúma;SC;94;94;83;0,883;4;Sim
+2026;12;MEDICINA;Bacharelado;82;UNIVERSIDADE DO OESTE DE SANTA CATARINA;UNOESC;Universidade;Comunitária/Confessional;69624;1;4209003;Joaçaba;SC;33;33;27;0,818;4;Sim
+2026;12;MEDICINA;Bacharelado;271;UNIVERSIDADE DO OESTE PAULISTA;UNOESTE;Universidade;Privada sem fins lucrativos;6496;1;3541406;Presidente Prudente;SP;116;115;85;0,739;3;Não
+2026;12;MEDICINA;Bacharelado;271;UNIVERSIDADE DO OESTE PAULISTA;UNOESTE;Universidade;Privada sem fins lucrativos;1408261;1;3518701;Guarujá;SP;45;45;30;0,667;3;Não
+2026;12;MEDICINA;Bacharelado;271;UNIVERSIDADE DO OESTE PAULISTA;UNOESTE;Universidade;Privada sem fins lucrativos;1408262;1;3525300;Jaú;SP;33;33;21;0,636;3;Não
+2026;12;MEDICINA;Bacharelado;1189;UNIVERSIDADE DO PLANALTO CATARINENSE;UNIPLAC;Universidade;Privada sem fins lucrativos;69464;1;4209300;Lages;SC;56;56;48;0,857;4;Não
+2026;12;MEDICINA;Bacharelado;494;UNIVERSIDADE DO SUL DE SANTA CATARINA;UNISUL;Universidade;Comunitária/Confessional;20249;1;4218707;Tubarão;SC;119;119;49;0,412;2;Sim
+2026;12;MEDICINA;Bacharelado;494;UNIVERSIDADE DO SUL DE SANTA CATARINA;UNISUL;Universidade;Comunitária/Confessional;97679;1;4211900;Palhoça;SC;111;111;73;0,658;3;Sim
+2026;12;MEDICINA;Bacharelado;83;UNIVERSIDADE DO VALE DO ITAJAI;UNIVALI;Universidade;Comunitária/Confessional;19434;1;4208203;Itajaí;SC;40;40;33;0,825;4;Não
+2026;12;MEDICINA;Bacharelado;14;UNIVERSIDADE DO VALE DO RIO DOS SINOS;UNISINOS;Universidade;Comunitária/Confessional;1397773;1;4318705;São Leopoldo;RS;53;53;34;0,642;3;Não
+2026;12;MEDICINA;Bacharelado;1586;UNIVERSIDADE DO VALE DO SAPUCAI;UNIVAS;Universidade;Privada sem fins lucrativos;5206;1;3152501;Pouso Alegre;MG;83;83;67;0,807;4;Sim
+2026;12;MEDICINA;Bacharelado;1041;UNIVERSIDADE DO VALE DO TAQUARI;UNIVATES;Universidade;Comunitária/Confessional;1179501;1;4311403;Lajeado;RS;38;38;23;0,605;3;Não
+2026;12;MEDICINA;Bacharelado;163;UNIVERSIDADE ESTACIO DE SA;UNESA;Universidade;Privada com fins lucrativos;18594;1;3304557;Rio de Janeiro;RJ;106;106;67;0,632;3;Não
+2026;12;MEDICINA;Bacharelado;163;UNIVERSIDADE ESTACIO DE SA;UNESA;Universidade;Privada com fins lucrativos;1399482;1;3300100;Angra dos Reis;RJ;43;42;20;0,476;2;Não
+2026;12;MEDICINA;Bacharelado;163;UNIVERSIDADE ESTACIO DE SA;UNESA;Universidade;Privada com fins lucrativos;5001183;1;3304557;Rio de Janeiro;RJ;86;86;66;0,767;4;Não
+2026;12;MEDICINA;Bacharelado;54;UNIVERSIDADE ESTADUAL DE CAMPINAS;UNICAMP;Universidade;Pública Estadual;2695;1;3509502;Campinas;SP;118;116;110;0,948;5;Não
+2026;12;MEDICINA;Bacharelado;32;UNIVERSIDADE ESTADUAL DE CIENCIAS DA SAUDE DE ALAGOAS - UNCISAL;UNCISAL;Universidade;Pública Estadual;2348;1;2704302;Maceió;AL;52;51;49;0,961;5;Não
+2026;12;MEDICINA;Bacharelado;9;UNIVERSIDADE ESTADUAL DE LONDRINA;UEL;Universidade;Pública Estadual;758;1;4113700;Londrina;PR;80;80;64;0,8;4;Não
+2026;12;MEDICINA;Bacharelado;57;UNIVERSIDADE ESTADUAL DE MARINGA;UEM;Universidade;Pública Estadual;3418;1;4115200;Maringá;PR;42;42;38;0,905;5;Não
+2026;12;MEDICINA;Bacharelado;1028;UNIVERSIDADE ESTADUAL DE MATO GROSSO DO SUL;UEMS;Universidade;Pública Estadual;1313341;1;5002704;Campo Grande;MS;44;43;36;0,837;4;Não
+2026;12;MEDICINA;Bacharelado;367;UNIVERSIDADE ESTADUAL DE MONTES CLAROS;UNIMONTES;Universidade;Pública Estadual;7837;1;3143302;Montes Claros;MG;130;89;75;0,843;4;Não
+2026;12;MEDICINA;Bacharelado;730;UNIVERSIDADE ESTADUAL DE PONTA GROSSA;UEPG;Universidade;Pública Estadual;150039;1;4119905;Ponta Grossa;PR;59;58;54;0,931;5;Não
+2026;12;MEDICINA;Bacharelado;24;UNIVERSIDADE ESTADUAL DE SANTA CRUZ;UESC;Universidade;Pública Estadual;49910;1;2913606;Ilhéus;BA;44;44;38;0,864;4;Não
+2026;12;MEDICINA;Bacharelado;29;UNIVERSIDADE ESTADUAL DO CEARA;UECE;Universidade;Pública Estadual;66248;1;2304400;Fortaleza;CE;77;74;65;0,878;4;Não
+2026;12;MEDICINA;Bacharelado;1126;UNIVERSIDADE ESTADUAL DO CENTRO OESTE;UNICENTRO;Universidade;Pública Estadual;1448710;1;4109401;Guarapuava;PR;37;36;35;0,972;5;Não
+2026;12;MEDICINA;Bacharelado;568;UNIVERSIDADE ESTADUAL DO MARANHÃO;UEMA;Universidade;Pública Estadual;71689;1;2103000;Caxias;MA;27;27;21;0,778;4;Não
+2026;12;MEDICINA;Bacharelado;609;UNIVERSIDADE ESTADUAL DO OESTE DO PARANA;UNIOESTE;Universidade;Pública Estadual;14725;1;4104808;Cascavel;PR;36;35;31;0,886;4;Não
+2026;12;MEDICINA;Bacharelado;609;UNIVERSIDADE ESTADUAL DO OESTE DO PARANA;UNIOESTE;Universidade;Pública Estadual;1214209;1;4108403;Francisco Beltrão;PR;33;33;30;0,909;5;Não
+2026;12;MEDICINA;Bacharelado;756;UNIVERSIDADE ESTADUAL DO PIAUI;UESPI;Universidade;Pública Estadual;19086;1;2211001;Teresina;PI;43;39;31;0,795;4;Não
+2026;12;MEDICINA;Bacharelado;688;UNIVERSIDADE ESTADUAL DO SUDOESTE DA BAHIA;UESB;Universidade;Pública Estadual;1146605;1;2918001;Jequié;BA;1;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;829;UNIVERSIDADE ESTADUAL DO TOCANTINS;UNITINS;Universidade;Pública Estadual;1594878;1;1702554;Augustinópolis;TO;27;25;20;0,8;4;Não
+2026;12;MEDICINA;Bacharelado;56;UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO;UNESP;Universidade;Pública Estadual;3148;1;3507506;Botucatu;SP;79;79;74;0,937;5;Não
+2026;12;MEDICINA;Bacharelado;384;Universidade Evangelica de Goias;UniEVANGELICA;Universidade;Privada sem fins lucrativos;108884;1;5201108;Anápolis;GO;105;105;97;0,924;5;Sim
+2026;12;MEDICINA;Bacharelado;578;UNIVERSIDADE FEDERAL DA BAHIA;UFBA;Universidade;Pública Federal;13286;1;2927408;Salvador;BA;154;154;135;0,877;4;Não
+2026;12;MEDICINA;Bacharelado;578;UNIVERSIDADE FEDERAL DA BAHIA;UFBA;Universidade;Pública Federal;1342505;1;2933307;Vitória da Conquista;BA;97;78;59;0,756;4;Não
+2026;12;MEDICINA;Bacharelado;15121;UNIVERSIDADE FEDERAL DA FRONTEIRA SUL;UFFS;Universidade;Pública Federal;5001101;1;4314100;Passo Fundo;RS;29;29;27;0,931;5;Não
+2026;12;MEDICINA;Bacharelado;15001;UNIVERSIDADE FEDERAL DA INTEGRACÃO LATINO-AMERICANA;UNILA;Universidade;Pública Federal;1292726;1;4108304;Foz do Iguaçu;PR;51;48;25;0,521;2;Não
+2026;12;MEDICINA;Bacharelado;579;UNIVERSIDADE FEDERAL DA PARAIBA;UFPB;Universidade;Pública Federal;13424;1;2507507;João Pessoa;PB;83;54;48;0,889;4;Não
+2026;12;MEDICINA;Bacharelado;577;UNIVERSIDADE FEDERAL DE ALAGOAS;UFAL;Universidade;Pública Federal;13200;1;2704302;Maceió;AL;96;96;68;0,708;3;Não
+2026;12;MEDICINA;Bacharelado;577;UNIVERSIDADE FEDERAL DE ALAGOAS;UFAL;Universidade;Pública Federal;1257524;1;2700300;Arapiraca;AL;26;26;22;0,846;4;Não
+2026;12;MEDICINA;Bacharelado;595;UNIVERSIDADE FEDERAL DE ALFENAS;UNIFAL-MG;Universidade;Pública Federal;1202573;1;3101607;Alfenas;MG;2;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;2564;UNIVERSIDADE FEDERAL DE CAMPINA GRANDE;UFCG;Universidade;Pública Federal;13453;1;2504009;Campina Grande;PB;76;76;51;0,671;3;Não
+2026;12;MEDICINA;Bacharelado;2564;UNIVERSIDADE FEDERAL DE CAMPINA GRANDE;UFCG;Universidade;Pública Federal;1101742;1;2503704;Cajazeiras;PB;21;21;18;0,857;4;Não
+2026;12;MEDICINA;Bacharelado;25274;UNIVERSIDADE FEDERAL DE CATALÃO;UFCAT;Universidade;Pública Federal;1406536;1;5205109;Catalão;GO;30;28;23;0,821;4;Não
+2026;12;MEDICINA;Bacharelado;584;UNIVERSIDADE FEDERAL DE GOIAS;UFG;Universidade;Pública Federal;14093;1;5208707;Goiânia;GO;105;105;97;0,924;5;Não
+2026;12;MEDICINA;Bacharelado;25282;UNIVERSIDADE FEDERAL DE JATAI;UFJ;Universidade;Pública Federal;1292869;1;5211909;Jataí;GO;52;52;40;0,769;4;Não
+2026;12;MEDICINA;Bacharelado;576;UNIVERSIDADE FEDERAL DE JUIZ DE FORA;UFJF;Universidade;Pública Federal;13103;1;3136702;Juiz de Fora;MG;74;73;69;0,945;5;Não
+2026;12;MEDICINA;Bacharelado;576;UNIVERSIDADE FEDERAL DE JUIZ DE FORA;UFJF;Universidade;Pública Federal;5001167;1;3127701;Governador Valadares;MG;88;88;78;0,886;4;Não
+2026;12;MEDICINA;Bacharelado;592;UNIVERSIDADE FEDERAL DE LAVRAS;UFLA;Universidade;Pública Federal;1267038;1;3138203;Lavras;MG;21;21;21;1;5;Não
+2026;12;MEDICINA;Bacharelado;1;UNIVERSIDADE FEDERAL DE MATO GROSSO;UFMT;Universidade;Pública Federal;12;1;5103403;Cuiabá;MT;34;34;33;0,971;5;Não
+2026;12;MEDICINA;Bacharelado;1;UNIVERSIDADE FEDERAL DE MATO GROSSO;UFMT;Universidade;Pública Federal;1261972;1;5107909;Sinop;MT;38;38;34;0,895;4;Não
+2026;12;MEDICINA;Bacharelado;694;UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL;UFMS;Universidade;Pública Federal;15839;1;5002704;Campo Grande;MS;81;81;66;0,815;4;Não
+2026;12;MEDICINA;Bacharelado;694;UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL;UFMS;Universidade;Pública Federal;1264844;1;5008305;Três Lagoas;MS;64;54;48;0,889;4;Não
+2026;12;MEDICINA;Bacharelado;575;UNIVERSIDADE FEDERAL DE MINAS GERAIS;UFMG;Universidade;Pública Federal;12970;1;3106200;Belo Horizonte;MG;161;159;144;0,906;5;Não
+2026;12;MEDICINA;Bacharelado;6;UNIVERSIDADE FEDERAL DE OURO PRETO;UFOP;Universidade;Pública Federal;103596;1;3146107;Ouro Preto;MG;33;33;29;0,879;4;Não
+2026;12;MEDICINA;Bacharelado;634;UNIVERSIDADE FEDERAL DE PELOTAS;UFPEL;Universidade;Pública Federal;14975;1;4314407;Pelotas;RS;76;76;59;0,776;4;Não
+2026;12;MEDICINA;Bacharelado;580;UNIVERSIDADE FEDERAL DE PERNAMBUCO;UFPE;Universidade;Pública Federal;13601;1;2611606;Recife;PE;128;126;110;0,873;4;Não
+2026;12;MEDICINA;Bacharelado;580;UNIVERSIDADE FEDERAL DE PERNAMBUCO;UFPE;Universidade;Pública Federal;1189778;1;2604106;Caruaru;PE;73;73;65;0,89;4;Não
+2026;12;MEDICINA;Bacharelado;25352;Universidade Federal de Rondonopolis;UFR;Universidade;Pública Federal;1261971;1;5107602;Rondonópolis;MT;1;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;789;UNIVERSIDADE FEDERAL DE RORAIMA;UFRR;Universidade;Pública Federal;16904;1;1400100;Boa Vista;RR;76;76;57;0,75;4;Não
+2026;12;MEDICINA;Bacharelado;585;UNIVERSIDADE FEDERAL DE SANTA CATARINA;UFSC;Universidade;Pública Federal;14234;1;4205407;Florianópolis;SC;71;42;33;0,786;4;Não
+2026;12;MEDICINA;Bacharelado;585;UNIVERSIDADE FEDERAL DE SANTA CATARINA;UFSC;Universidade;Pública Federal;5001427;1;4201406;Araranguá;SC;62;35;26;0,743;3;Não
+2026;12;MEDICINA;Bacharelado;582;UNIVERSIDADE FEDERAL DE SANTA MARIA;UFSM;Universidade;Pública Federal;13866;1;4316907;Santa Maria;RS;63;62;52;0,839;4;Não
+2026;12;MEDICINA;Bacharelado;7;UNIVERSIDADE FEDERAL DE SÃO CARLOS;UFSCAR;Universidade;Pública Federal;90091;1;3548906;São Carlos;SP;38;38;37;0,974;5;Não
+2026;12;MEDICINA;Bacharelado;107;UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI;UFSJ;Universidade;Pública Federal;120983;1;3122306;Divinópolis;MG;1;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;107;UNIVERSIDADE FEDERAL DE SÃO JOÃO DEL REI;UFSJ;Universidade;Pública Federal;1216474;1;3162500;São João del Rei;MG;1;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;591;UNIVERSIDADE FEDERAL DE SÃO PAULO;UNIFESP;Universidade;Pública Federal;14563;1;3550308;São Paulo;SP;125;121;113;0,934;5;Não
+2026;12;MEDICINA;Bacharelado;3;UNIVERSIDADE FEDERAL DE SERGIPE;UFS;Universidade;Pública Federal;303;1;2800308;Aracaju;SE;48;48;42;0,875;4;Não
+2026;12;MEDICINA;Bacharelado;3;UNIVERSIDADE FEDERAL DE SERGIPE;UFS;Universidade;Pública Federal;1108153;1;2803500;Lagarto;SE;100;99;63;0,636;3;Não
+2026;12;MEDICINA;Bacharelado;17;UNIVERSIDADE FEDERAL DE UBERLANDIA;UFU;Universidade;Pública Federal;1439;1;3170206;Uberlândia;MG;88;86;69;0,802;4;Não
+2026;12;MEDICINA;Bacharelado;8;UNIVERSIDADE FEDERAL DE VICOSA;UFV;Universidade;Pública Federal;1068548;1;3171303;Viçosa;MG;50;50;46;0,92;5;Não
+2026;12;MEDICINA;Bacharelado;549;UNIVERSIDADE FEDERAL DO ACRE;UFAC;Universidade;Pública Federal;53338;1;1200401;Rio Branco;AC;40;40;31;0,775;4;Não
+2026;12;MEDICINA;Bacharelado;830;UNIVERSIDADE FEDERAL DO AMAPA;UNIFAP;Universidade;Pública Federal;1029763;1;1600303;Macapá;AP;52;52;44;0,846;4;Não
+2026;12;MEDICINA;Bacharelado;4;UNIVERSIDADE FEDERAL DO AMAZONAS;UFAM;Universidade;Pública Federal;389;1;1302603;Manaus;AM;100;99;67;0,677;3;Não
+2026;12;MEDICINA;Bacharelado;18759;UNIVERSIDADE FEDERAL DO CARIRI;UFCA;Universidade;Pública Federal;54494;1;2301901;Barbalha;CE;76;76;67;0,882;4;Não
+2026;12;MEDICINA;Bacharelado;583;UNIVERSIDADE FEDERAL DO CEARA;UFC;Universidade;Pública Federal;13996;1;2304400;Fortaleza;CE;157;151;134;0,887;4;Não
+2026;12;MEDICINA;Bacharelado;583;UNIVERSIDADE FEDERAL DO CEARA;UFC;Universidade;Pública Federal;54490;1;2312908;Sobral;CE;32;32;30;0,938;5;Não
+2026;12;MEDICINA;Bacharelado;25277;UNIVERSIDADE FEDERAL DO DELTA DO PARNAIBA;UFDPAR;Universidade;Pública Federal;1202553;1;2207702;Parnaíba;PI;45;45;37;0,822;4;Não
+2026;12;MEDICINA;Bacharelado;573;UNIVERSIDADE FEDERAL DO ESPIRITO SANTO;UFES;Universidade;Pública Federal;12813;1;3205309;Vitória;ES;37;36;34;0,944;5;Não
+2026;12;MEDICINA;Bacharelado;693;UNIVERSIDADE FEDERAL DO ESTADO DO RIO DE JANEIRO;UNIRIO;Universidade;Pública Federal;15783;1;3304557;Rio de Janeiro;RJ;124;83;67;0,807;4;Não
+2026;12;MEDICINA;Bacharelado;548;UNIVERSIDADE FEDERAL DO MARANHÃO;UFMA;Universidade;Pública Federal;11446;1;2111300;São Luís;MA;52;52;41;0,788;4;Não
+2026;12;MEDICINA;Bacharelado;548;UNIVERSIDADE FEDERAL DO MARANHÃO;UFMA;Universidade;Pública Federal;1257777;1;2108603;Pinheiro;MA;1;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;29118;Universidade Federal do Norte do Tocantins;UFNT;Universidade;Pública Federal;1327450;1;1702109;Araguaína;TO;33;31;28;0,903;5;Não
+2026;12;MEDICINA;Bacharelado;18506;UNIVERSIDADE FEDERAL DO OESTE DA BAHIA;UFOB;Universidade;Pública Federal;1292725;1;2903201;Barreiras;BA;28;28;22;0,786;4;Não
+2026;12;MEDICINA;Bacharelado;569;UNIVERSIDADE FEDERAL DO PARA;UFPA;Universidade;Pública Federal;12015;1;1501402;Belém;PA;54;54;32;0,593;2;Não
+2026;12;MEDICINA;Bacharelado;569;UNIVERSIDADE FEDERAL DO PARA;UFPA;Universidade;Pública Federal;1202539;1;1500602;Altamira;PA;25;24;11;0,458;2;Não
+2026;12;MEDICINA;Bacharelado;571;UNIVERSIDADE FEDERAL DO PARANA;UFPR;Universidade;Pública Federal;12569;1;4106902;Curitiba;PR;97;95;83;0,874;4;Não
+2026;12;MEDICINA;Bacharelado;571;UNIVERSIDADE FEDERAL DO PARANA;UFPR;Universidade;Pública Federal;5001466;1;4127700;Toledo;PR;31;31;30;0,968;5;Não
+2026;12;MEDICINA;Bacharelado;5;UNIVERSIDADE FEDERAL DO PIAUI;UFPI;Universidade;Pública Federal;484;1;2211001;Teresina;PI;74;61;50;0,82;4;Não
+2026;12;MEDICINA;Bacharelado;4503;UNIVERSIDADE FEDERAL DO RECONCAVO DA BAHIA;UFRB;Universidade;Pública Federal;1202547;1;2928703;Santo Antônio de Jesus;BA;42;26;16;0,615;3;Não
+2026;12;MEDICINA;Bacharelado;586;UNIVERSIDADE FEDERAL DO RIO DE JANEIRO;UFRJ;Universidade;Pública Federal;14359;1;3304557;Rio de Janeiro;RJ;98;92;83;0,902;5;Não
+2026;12;MEDICINA;Bacharelado;586;UNIVERSIDADE FEDERAL DO RIO DE JANEIRO;UFRJ;Universidade;Pública Federal;121850;1;3302403;Macaé;RJ;28;28;22;0,786;4;Não
+2026;12;MEDICINA;Bacharelado;12;UNIVERSIDADE FEDERAL DO RIO GRANDE;FURG;Universidade;Pública Federal;1026;1;4315602;Rio Grande;RS;73;72;64;0,889;4;Não
+2026;12;MEDICINA;Bacharelado;570;UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE;UFRN;Universidade;Pública Federal;12345;1;2408102;Natal;RN;51;50;48;0,96;5;Não
+2026;12;MEDICINA;Bacharelado;570;UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE;UFRN;Universidade;Pública Federal;1202546;1;2402006;Caicó;RN;2;;;;SC;Não
+2026;12;MEDICINA;Bacharelado;581;UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL;UFRGS;Universidade;Pública Federal;13723;1;4314902;Porto Alegre;RS;98;52;45;0,865;4;Não
+2026;12;MEDICINA;Bacharelado;18812;UNIVERSIDADE FEDERAL DO SUL DA BAHIA;UFSB;Universidade;Pública Federal;1292917;1;2931350;Teixeira de Freitas;BA;103;103;58;0,563;2;Não
+2026;12;MEDICINA;Bacharelado;597;UNIVERSIDADE FEDERAL DO TRIANGULO MINEIRO;UFTM;Universidade;Pública Federal;14615;1;3170107;Uberaba;MG;110;102;89;0,873;4;Não
+2026;12;MEDICINA;Bacharelado;596;UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI;UFVJM;Universidade;Pública Federal;1185076;1;3121605;Diamantina;MG;29;29;24;0,828;4;Não
+2026;12;MEDICINA;Bacharelado;596;UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI;UFVJM;Universidade;Pública Federal;1292713;1;3168606;Teófilo Otoni;MG;31;31;25;0,806;4;Não
+2026;12;MEDICINA;Bacharelado;572;UNIVERSIDADE FEDERAL FLUMINENSE;UFF;Universidade;Pública Federal;12692;1;3303302;Niterói;RJ;85;85;76;0,894;4;Não
+2026;12;MEDICINA;Bacharelado;589;UNIVERSIDADE FEDERAL RURAL DO SEMI-ARIDO;UFERSA;Universidade;Pública Federal;1342537;1;2408003;Mossoró;RN;40;40;37;0,925;5;Não
+2026;12;MEDICINA;Bacharelado;23;UNIVERSIDADE FEEVALE;FEEVALE;Universidade;Comunitária/Confessional;1399487;1;4313409;Novo Hamburgo;RS;74;74;44;0,595;2;Sim
+2026;12;MEDICINA;Bacharelado;426;UNIVERSIDADE FRANCISCANA;UFN;Universidade;Comunitária/Confessional;1183313;1;4316907;Santa Maria;RS;44;44;25;0,568;2;Não
+2026;12;MEDICINA;Bacharelado;330;UNIVERSIDADE IGUACU;UNIG;Universidade;Privada sem fins lucrativos;7414;1;3303500;Nova Iguaçu;RJ;94;93;40;0,43;2;Sim
+2026;12;MEDICINA;Bacharelado;330;UNIVERSIDADE IGUACU;UNIG;Universidade;Privada sem fins lucrativos;19294;1;3302205;Itaperuna;RJ;79;79;42;0,532;2;Sim
+2026;12;MEDICINA;Bacharelado;449;UNIVERSIDADE LUTERANA DO BRASIL;ULBRA;Universidade;Comunitária/Confessional;9326;1;4304606;Canoas;RS;73;71;37;0,521;2;Não
+2026;12;MEDICINA;Bacharelado;953;UNIVERSIDADE METROPOLITANA DE SANTOS;UNIMES;Universidade;Privada sem fins lucrativos;19206;1;3548500;Santos;SP;100;100;61;0,61;3;Não
+2026;12;MEDICINA;Bacharelado;605;UNIVERSIDADE MUNICIPAL DE SÃO CAETANO DO SUL;USCS;Universidade;Especial;1278877;1;3548807;São Caetano do Sul;SP;67;67;56;0,836;4;Não
+2026;12;MEDICINA;Bacharelado;605;UNIVERSIDADE MUNICIPAL DE SÃO CAETANO DO SUL;USCS;Universidade;Especial;1349675;1;3550308;São Paulo;SP;63;63;56;0,889;4;Não
+2026;12;MEDICINA;Bacharelado;669;UNIVERSIDADE NILTON LINS;UNINILTONLINS;Universidade;Privada sem fins lucrativos;49060;1;1302603;Manaus;AM;96;96;51;0,531;2;Não
+2026;12;MEDICINA;Bacharelado;316;UNIVERSIDADE NOVE DE JULHO;UNINOVE;Universidade;Privada sem fins lucrativos;82224;1;3550308;São Paulo;SP;349;349;279;0,799;4;Não
+2026;12;MEDICINA;Bacharelado;316;UNIVERSIDADE NOVE DE JULHO;UNINOVE;Universidade;Privada sem fins lucrativos;1390317;1;3548708;São Bernardo do Campo;SP;150;148;107;0,723;3;Não
+2026;12;MEDICINA;Bacharelado;316;UNIVERSIDADE NOVE DE JULHO;UNINOVE;Universidade;Privada sem fins lucrativos;1397771;1;3534401;Osasco;SP;126;125;80;0,64;3;Não
+2026;12;MEDICINA;Bacharelado;316;UNIVERSIDADE NOVE DE JULHO;UNINOVE;Universidade;Privada sem fins lucrativos;1397772;1;3518800;Guarulhos;SP;142;139;113;0,813;4;Não
+2026;12;MEDICINA;Bacharelado;316;UNIVERSIDADE NOVE DE JULHO;UNINOVE;Universidade;Privada sem fins lucrativos;1399478;1;3506003;Bauru;SP;192;192;150;0,781;4;Não
+2026;12;MEDICINA;Bacharelado;316;UNIVERSIDADE NOVE DE JULHO;UNINOVE;Universidade;Privada sem fins lucrativos;1399479;1;3529401;Mauá;SP;76;76;67;0,882;4;Não
+2026;12;MEDICINA;Bacharelado;437;UNIVERSIDADE PARANAENSE;UNIPAR;Universidade;Privada com fins lucrativos;1399481;1;4128104;Umuarama;PR;109;109;77;0,706;3;Não
+2026;12;MEDICINA;Bacharelado;1042;UNIVERSIDADE POSITIVO;UP;Universidade;Privada com fins lucrativos;59414;1;4106902;Curitiba;PR;198;198;169;0,854;4;Não
+2026;12;MEDICINA;Bacharelado;718;UNIVERSIDADE POTIGUAR;UNP;Universidade;Privada com fins lucrativos;91219;1;2408102;Natal;RN;216;216;179;0,829;4;Não
+2026;12;MEDICINA;Bacharelado;30;UNIVERSIDADE PROFESSOR EDSON ANTONIO VELANO;UNIFENAS;Universidade;Privada sem fins lucrativos;2304;1;3101607;Alfenas;MG;73;73;55;0,753;4;Não
+2026;12;MEDICINA;Bacharelado;30;UNIVERSIDADE PROFESSOR EDSON ANTONIO VELANO;UNIFENAS;Universidade;Privada sem fins lucrativos;64918;1;3106200;Belo Horizonte;MG;132;126;99;0,786;4;Não
+2026;12;MEDICINA;Bacharelado;76;UNIVERSIDADE REGIONAL DE BLUMENAU;FURB;Universidade;Especial;3677;1;4202404;Blumenau;SC;82;82;53;0,646;3;Não
+2026;12;MEDICINA;Bacharelado;532;UNIVERSIDADE REGIONAL DO NOROESTE DO ESTADO DO RIO GRANDE DO SUL;UNIJUI;Universidade;Comunitária/Confessional;1457503;1;4310207;Ijuí;RS;43;42;25;0,595;2;Sim
+2026;12;MEDICINA;Bacharelado;423;UNIVERSIDADE REGIONAL INTEGRADA DO ALTO URUGUAI E DAS MISSÕES;URI;Universidade;Comunitária/Confessional;1399485;1;4307005;Erechim;RS;58;58;45;0,776;4;Sim
+2026;12;MEDICINA;Bacharelado;385;UNIVERSIDADE SALVADOR;UNIFACS;Universidade;Privada com fins lucrativos;5000979;1;2927408;Salvador;BA;286;284;171;0,602;3;Não
+2026;12;MEDICINA;Bacharelado;375;UNIVERSIDADE SANTO AMARO;UNISA;Universidade;Privada sem fins lucrativos;74655;1;3550308;São Paulo;SP;122;120;91;0,758;4;Sim
+2026;12;MEDICINA;Bacharelado;670;UNIVERSIDADE SÃO FRANCISCO;USF;Universidade;Comunitária/Confessional;15475;1;3507605;Bragança Paulista;SP;70;70;43;0,614;3;Sim
+2026;12;MEDICINA;Bacharelado;203;UNIVERSIDADE SÃO JUDAS TADEU;USJT;Universidade;Privada com fins lucrativos;1455021;1;3513504;Cubatão;SP;55;55;43;0,782;4;Não
+2026;12;MEDICINA;Bacharelado;398;UNIVERSIDADE TIRADENTES;UNIT;Universidade;Privada com fins lucrativos;1483768;1;2802106;Estância;SE;51;51;43;0,843;4;Não
+2026;12;MEDICINA;Bacharelado;398;UNIVERSIDADE TIRADENTES;UNIT;Universidade;Privada com fins lucrativos;5000001;1;2800308;Aracaju;SE;92;89;75;0,843;4;Não
+2026;12;MEDICINA;Bacharelado;513;UNIVERSIDADE VALE DO RIO DOCE;UNIVALE;Universidade;Comunitária/Confessional;1102360;1;3127701;Governador Valadares;MG;39;39;32;0,821;4;Não
+2026;12;MEDICINA;Bacharelado;664;UNIVERSIDADE VILA VELHA;UVV;Universidade;Privada com fins lucrativos;98406;1;3205200;Vila Velha;ES;119;119;97;0,815;4;Não
+;;;;;;;;;;;;;;;;;;;
+¹ Nome, Sigla e Organização Acadêmica das IES  são divulgados considerando dados do Cadastro eMEC.;;;;;;;;;;;;;;;;;;;
+² A fonte de dados utilizada para a categoria administrativa das IES corresponde ao dado do Cadastro e-MEC na data do enquadramento dos cursos.;;;;;;;;;;;;;;;;;;;
