@@ -1,0 +1,434 @@
+---
+title: "Análise ENAMED 2026 - UNIGRANRIO"
+format: pdf
+---
+
+```{r pacotes}
+#| echo: false
+#| warning: false
+library(tidyverse)
+library(readr)
+library(here)
+
+```
+
+## Metodologia
+
+Os alunos foram classificados em dois grupos: concluintes (último ano da formação) e quartanistas (quarto período da faculdade), de acordo com o período que estavam matriculados.
+
+Foram considerados proficientes os alunos que obtiveram nota geral maior ou igual a 60 pontos.
+
+A média geral foi baseada nas notas gerais dos alunos, considerando apenas aqueles que obtiveram nota maior ou igual a zero.
+
+Os códigos das IES foram obtidos diretamente do site do INEP, e os cursos da Afya foram identificados com base na lista de cursos da Afya. Alguns cursos não estavam com nome Afya e não foram considerados na análise.
+
+A seguir, Os dois cursos da UNIGRANRIO foram destacados, e os demais cursos da Afya foram agrupados em uma categoria chamada "Demais Afya". O mesmo foi feito para os cursos do Rio de Janeiro, agrupando os demais cursos em "Demais Rio" e "Demais Rio_privadas". Neste último foram excluídas as universidades públicas do Rio de Janeiro, como UFRJ, UERJ, UNIRIO e UFF.
+
+
+```{r microdados_arq3_enamed_2026}
+#| echo: false
+#| warning: false
+
+data3 <- read.delim(
+  here::here("data", "MICRODADOS_ENADE_2026_ARQ3.txt"),
+  sep = ";"
+) |>
+  mutate(
+    periodo_aluno = case_when(
+      NU_ANO_CURSO == 2028 ~ "Quartanista",
+      NU_ANO_CURSO == 2029 ~ "Quartanista",
+      NU_ANO_CURSO == 2027 ~ "Concluinte",
+      NU_ANO_CURSO == 2026 ~ "Concluinte",
+    )
+  )
+```
+
+
+```{r cursos}
+#| echo: false
+#| warning: false
+cursos_afya <- c(
+  18605,
+  75821, # UNIGRANRIO Caxias e Barra
+  1199575,
+  1184432,
+  107666,
+  1390309,
+  1185025,
+  85652,
+  1200578,
+  72669,
+  99476,
+  72667,
+  1487391,
+  1408509,
+  71859,
+  1399616,
+  1408505,
+  1050663,
+  5000812,
+  1487290,
+  1179189,
+  6711,
+  1180318,
+  72767,
+  1421013
+) # faltam algumas que ainda não têm o nome Afya na frente.
+
+cursos_rio <- c(
+  1184432,
+  18605,
+  75821,
+  9772,
+  9996,
+  9988,
+  1166567,
+  9805,
+  1408504,
+  10289,
+  5345,
+  4503,
+  11316,
+  18594,
+  1399482,
+  5001183,
+  15783,
+  14359,
+  121850,
+  12692,
+  7414,
+  19294
+)
+cursos_rio_privadas <- c(
+  1184432,
+  18605,
+  75821,
+  9772,
+  9996,
+  9988,
+  1166567,
+  9805,
+  1408504,
+  10289,
+  5345,
+  4503,
+  18594,
+  1399482,
+  5001183,
+  7414,
+  19294,
+  1192047
+)
+
+```
+
+
+
+```{r data_afya}
+#| echo: false
+#| warning: false
+data_afya <- data3 |>
+  filter(CO_CURSO %in% cursos_afya & NT_GER >= 0) |>
+  mutate(
+    instituicao = case_when(
+      CO_CURSO == 18605 ~ "UNIGRANRIO Caxias",
+      CO_CURSO == 75821 ~ "UNIGRANRIO Barra",
+      .default = "Demais Afya"
+    ),
+    PROFICIENCIA = case_when(
+      NT_GER >= 60 ~ "Proficiente",
+      NT_GER < 60 ~ "Não Proficiente"
+    )
+  ) |>
+  select(
+    CO_CURSO,
+    instituicao,
+    PROFICIENCIA,
+    periodo_aluno,
+    NT_GER,
+    IN_USO_ENARE
+  )
+
+```
+
+
+## Comparação entre os cursos da Afya
+
+### Tabela de percentual de proficientes e médias das notas gerais por período do aluno e instituição
+
+Na tabela abaixo, identificamos o percentual de proficientes e médias das unidades UNIGRANRIO comparadas com o grupo Afya (unidades que eram identificadas no portal do INEP).
+
+Chama a atenção as notas dos quartanistas, que foram melhores na UNIGRANRIO Caxias do que nas demais unidades; ao contrário do resultado dos concluíntes.
+
+```{r table_media_afya}
+#| echo: false
+#| warning: false
+table_data_afya <- data_afya |>
+  # filter(CO_CURSO != 107666) |>  # Retira Montes Claros -> não muda quase nada
+  summarise(
+    N = n(),
+    n_proficiente = sum(NT_GER >= 60),
+    perc_proficiente = round(mean(NT_GER >= 60) * 100, 1), # If the student is proficient, them is TRUE == 1,
+    # else, FALSE == 0. So, the mean is the percentage of proficient students.
+    Media_geral = round(mean(NT_GER, na.rm = T), 1),
+    Min_geral = round(min(NT_GER, na.rm = T), 1),
+    Max_geral = round(max(NT_GER, na.rm = T), 1),
+    .by = c(instituicao, periodo_aluno)
+  ) |>
+  arrange(instituicao, periodo_aluno)
+
+table_data_afya |>
+  flextable::flextable()
+```
+
+### Gráfico de caixas
+
+No gráfico abaixo visualizamos a mediana de cada grupo de acordo com seu período e IES.
+
+
+```{r mediana_afya}
+#| echo: false
+#| warning: false
+data_afya |>
+  ggplot(aes(x = periodo_aluno, y = NT_GER, fill = instituicao)) +
+  geom_boxplot() +
+  labs(
+    title = "Distribuição das notas gerais por período do aluno e instituição",
+    x = "Período do aluno",
+    y = "Nota geral"
+  ) +
+  theme_minimal() +
+  scale_fill_brewer(palette = "Set3")
+
+```
+
+
+### Gráfico de densidade
+
+No gráfico abaixo, verificamos que entres os conluíntes, as notas gerais da UNIGRANRIO Caxias ficaram concentradas em um patamar abaixo das demais, enquanto que entre os quartanistas, a UNIGRANRIO Caxias apresentou distribuição de semelhantes às demais unidades da Afya.
+
+
+```{r densidade_afya}
+#| echo: false
+#| warning: false
+data_afya |>
+  # filter(CO_CURSO != 107666) |>  # Retira Montes Claros
+  ggplot(aes(x = NT_GER, fill = instituicao)) +
+  geom_density(alpha = 0.7) +
+  labs(
+    title = "Distribuição das notas gerais por instituição",
+    x = "Nota geral",
+    y = "Contagem"
+  ) +
+  facet_wrap(~periodo_aluno) +
+  theme_minimal() +
+  scale_fill_brewer(palette = "Set3")
+
+```
+
+## Comparação com outras instituições do Rio de Janeiro
+
+### Tabela de percentual de proficientes e médias das notas gerais por período do aluno e instituição
+
+Quando comparadas com as demais instituições do estado do Rio de Janeiro, as unidades da UNIGRANRIO apresentaram desempenho abaixo das demais instituições privadas do estado, considerando tanto concluíntes e quanto quartanistas.
+
+```{r data_rio}
+#| echo: false
+#| warning: false
+data_rio <- data3 |>
+  filter(CO_CURSO %in% cursos_rio & NT_GER >= 0) |>
+  mutate(
+    instituicao = case_when(
+      CO_CURSO == 18605 ~ "UNIGRANRIO Caxias",
+      CO_CURSO == 75821 ~ "UNIGRANRIO Barra",
+      .default = "Demais Rio"
+    ),
+    PROFICIENCIA = case_when(
+      NT_GER >= 60 ~ "Proficiente",
+      NT_GER < 60 ~ "Não Proficiente"
+    )
+  ) |>
+  select(
+    CO_CURSO,
+    instituicao,
+    PROFICIENCIA,
+    periodo_aluno,
+    NT_GER,
+    IN_USO_ENARE
+  )
+```
+
+
+```{r table_rio}
+#| echo: false
+#| warning: false
+table_data_rio <- data_rio |>
+  # filter(CO_CURSO != 107666) |>  # Retira Montes Claros -> não muda quase nada
+  summarise(
+    N = n(),
+    n_proficiente = sum(NT_GER >= 60),
+    perc_proficiente = round(mean(NT_GER >= 60) * 100, 1), # If the student is proficient, them is TRUE == 1,
+    # else, FALSE == 0. So, the mean is the percentage of proficient students.
+    Media_geral = round(mean(NT_GER, na.rm = T), 1),
+    Min_geral = round(min(NT_GER, na.rm = T), 1),
+    Max_geral = round(max(NT_GER, na.rm = T), 1),
+    .by = c(instituicao, periodo_aluno)
+  ) |>
+  arrange(instituicao, periodo_aluno)
+
+table_data_rio |>
+  flextable::flextable()
+
+```
+
+
+### Gráfico de caixas
+
+No gráfico notamos que a UNIGRANRIO Caxias manteve a mediana geral dos quartanistas nos níveis das demais IES do Rio de Janeiro.
+
+```{r mediana_rio}
+#| echo: false
+#| warning: false
+
+data_rio |>
+  ggplot(aes(x = periodo_aluno, y = NT_GER, fill = instituicao)) +
+  geom_boxplot() +
+  labs(
+    title = "Distribuição das notas gerais por período do aluno e instituição",
+    x = "Período do aluno",
+    y = "Nota geral"
+  ) +
+  theme_minimal() +
+  scale_fill_brewer(palette = "Set3")
+
+```
+
+### Gráfico de densidade
+
+Gráfico apresentando a concentração das notas gerais por instituição, considerando o período do aluno.
+```{r desindade_rio}
+#| echo: false
+#| warning: false
+data_rio |>
+  # filter(CO_CURSO != 107666) |>  # Retira Montes Claros
+  ggplot(aes(x = NT_GER, fill = instituicao)) +
+  geom_density(alpha = 0.7) +
+  labs(
+    title = "Distribuição das notas gerais por instituição",
+    x = "Nota geral",
+    y = "Contagem"
+  ) +
+  facet_wrap(~periodo_aluno) +
+  theme_minimal() +
+  scale_fill_brewer(palette = "Set3")
+
+```
+
+## Comparação com outras instituições privadas do Rio de Janeiro
+
+
+```{r data_rio_privadas}
+#| echo: false
+#| warning: false
+data_rio_privadas <- data3 |>
+  filter(CO_CURSO %in% cursos_rio_privadas & NT_GER >= 0) |>
+  mutate(
+    instituicao = case_when(
+      CO_CURSO == 18605 ~ "UNIGRANRIO Caxias",
+      CO_CURSO == 75821 ~ "UNIGRANRIO Barra",
+      .default = "Demais Rio_privadas"
+    ),
+    PROFICIENCIA = case_when(
+      NT_GER >= 60 ~ "Proficiente",
+      NT_GER < 60 ~ "Não Proficiente"
+    )
+  ) |>
+  select(
+    CO_CURSO,
+    instituicao,
+    PROFICIENCIA,
+    periodo_aluno,
+    NT_GER,
+    IN_USO_ENARE
+  )
+```
+
+### Tabela de percentual de proficientes e médias das notas gerais por período do aluno e instituição
+
+Na tabela abaixo, foram excluídas as universidades públicas do Rio de Janeiro, como UFRJ, UERJ, UNIRIO e UFF. A UNIGRANRIO Caxias manteve a mediana geral dos quartanistas nos níveis das demais IES privadas do Rio de Janeiro.
+
+```{r table_rio_privadas}
+#| echo: false
+#| warning: false
+
+table_data_rio_privadas <- data_rio_privadas |>
+  # filter(CO_CURSO != 107666) |>  # Retira Montes Claros -> não muda quase nada
+  summarise(
+   N = n(),
+    n_proficiente = sum(NT_GER >= 60),
+    perc_proficiente = round(mean(NT_GER >= 60) * 100, 1), # If the student is proficient, them is TRUE == 1,
+    # else, FALSE == 0. So, the mean is the percentage of proficient students.
+    Media_geral = round(mean(NT_GER, na.rm = T), 1),
+    Min_geral = round(min(NT_GER, na.rm = T), 1),
+    Max_geral = round(max(NT_GER, na.rm = T), 1),
+    .by = c(instituicao, periodo_aluno)
+  ) |>
+  arrange(instituicao, periodo_aluno)
+
+table_data_rio_privadas |>
+  flextable::flextable()
+```
+
+### Gráfico de caixas
+
+A mediana dos quartanistas da UNIGRANRIO Caxias foi ligeiramente maior do que as demais IES privadas.
+
+```{r mediana_rio_privadas}
+#| echo: false
+#| warning: false
+data_rio_privadas |>
+  ggplot(aes(x = periodo_aluno, y = NT_GER, fill = instituicao)) +
+  geom_boxplot() +
+  labs(
+    title = "Distribuição das notas gerais por período do aluno e instituição",
+    x = "Período do aluno",
+    y = "Nota geral"
+  ) +
+  theme_minimal() +
+  scale_fill_brewer(palette = "Set3")
+```
+
+### Gráfico de densidade
+
+Quando retiramos as universidades públicas, a distribuição das notas dos quartanistas da UNIGRANRIO Caxias praticamente se sobrepõe às demais IES privadas do Rio de Janeiro.
+
+```{r densidade_rio_privadas}
+#| echo: false
+#| warning: false
+data_rio_privadas |>
+  # filter(CO_CURSO != 107666) |>  # Retira Montes Claros
+  ggplot(aes(x = NT_GER, fill = instituicao)) +
+  geom_density(alpha = 0.7) +
+  labs(
+    title = "Distribuição das notas gerais por instituição",
+    x = "Nota geral",
+    y = "Contagem"
+  ) +
+  facet_wrap(~periodo_aluno) +
+  theme_minimal() +
+  scale_fill_brewer(palette = "Set3")
+
+
+```
+
+## Observações relevantes
+
+
+Os dados e gráficos foram obtidos com informações publicadas pelo INEP, considerando apenas os alunos que obtiveram nota geral maior ou igual a zero. 
+Alguns dados podem não corresponder à realidade, pois nem todos os cursos foram divulgados. 
+
+Outro fato é que o INEP separou as informações em várias tabelas, com finalidade de se adequar à Lei Geral de Proteção de Dados (LGPD), o que dificulta a análise completa e associação com outras variáveis.
+
+## Conclusão
+
+Como há diferenças entre as matrizes nos campi da UNIGRANRIO, as duas populações (concluintes e quartanistas) que fizeram a prova são diferentes e têm conteúdos diferentes. Portanto, o resultado atual não deve ser extrapolado para o futuro.

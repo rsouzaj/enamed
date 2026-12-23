@@ -362,7 +362,6 @@ cursos_rio_privadas <- c(
   10289,
   5345,
   4503,
-  11316,
   18594,
   1399482,
   5001183,
@@ -438,16 +437,3 @@ data_rio_privadas |>
 
 
 # distribuição de notas
-
-data_rio_privadas |>
-  # filter(CO_CURSO != 107666) |>  # Retira Montes Claros
-  ggplot(aes(x = NT_GER, fill = instituicao)) +
-  geom_density(alpha = 0.7) +
-  labs(
-    title = "Distribuição das notas gerais por instituição",
-    x = "Nota geral",
-    y = "Contagem"
-  ) +
-  facet_wrap(~periodo_aluno) +
-  theme_minimal() +
-  scale_fill_brewer(palette = "Set3")

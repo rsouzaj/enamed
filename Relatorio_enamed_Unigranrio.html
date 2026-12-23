@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Análise ENAMED 2026</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="Relatorio_enamed_Unigranrio_files/libs/clipboard/clipboard.min.js"></script>
+<script src="Relatorio_enamed_Unigranrio_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="Relatorio_enamed_Unigranrio_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="Relatorio_enamed_Unigranrio_files/libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="Relatorio_enamed_Unigranrio_files/libs/quarto-html/popper.min.js"></script>
+<script src="Relatorio_enamed_Unigranrio_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="Relatorio_enamed_Unigranrio_files/libs/quarto-html/anchor.min.js"></script>
+<link href="Relatorio_enamed_Unigranrio_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="Relatorio_enamed_Unigranrio_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="Relatorio_enamed_Unigranrio_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="Relatorio_enamed_Unigranrio_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="Relatorio_enamed_Unigranrio_files/libs/bootstrap/bootstrap-943e08653f4bd8ac7ab9292bfc489267.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="Relatorio_enamed_Unigranrio_files/libs/tabwid-1.1.3/tabwid.css" rel="stylesheet">
+
+<script src="Relatorio_enamed_Unigranrio_files/libs/tabwid-1.1.3/tabwid.js"></script>
+
+
+
+</head>
+
+<body class="fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Análise ENAMED 2026</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="metodologia" class="level2">
+<h2 class="anchored" data-anchor-id="metodologia">Metodologia</h2>
+<p>Os alunos foram classificados em dois grupos: concluintes (último ano da formação) e quartanistas (quarto período da faculdade), de acordo com o período que estavam matriculados.</p>
+<p>Foram considerados proficientes os alunos que obtiveram nota geral maior ou igual a 60 pontos.</p>
+<p>A média geral foi baseada nas notas gerais dos alunos, considerando apenas aqueles que obtiveram nota maior ou igual a zero.</p>
+<p>Os códigos das IES foram obtidos diretamente do site do INEP, e os cursos da Afya foram identificados com base na lista de cursos da Afya. Alguns cursos não estavam com nome Afya e não foram considerados na análise.</p>
+<p>A seguir, Os dois cursos da UNIGRANRIO foram destacados, e os demais cursos da Afya foram agrupados em uma categoria chamada “Demais Afya”. O mesmo foi feito para os cursos do Rio de Janeiro, agrupando os demais cursos em “Demais Rio” e “Demais Rio_privadas”. Neste último foram excluídas as universidades públicas do Rio de Janeiro, como UFRJ, UERJ, UNIRIO e UFF.</p>
+</section>
+<section id="comparação-entre-os-cursos-da-afya" class="level2">
+<h2 class="anchored" data-anchor-id="comparação-entre-os-cursos-da-afya">Comparação entre os cursos da Afya</h2>
+<section id="tabela-de-percentual-de-proficientes-e-médias-das-notas-gerais-por-período-do-aluno-e-instituição" class="level3">
+<h3 class="anchored" data-anchor-id="tabela-de-percentual-de-proficientes-e-médias-das-notas-gerais-por-período-do-aluno-e-instituição">Tabela de percentual de proficientes e médias das notas gerais por período do aluno e instituição</h3>
+<p>Na tabela abaixo, identificamos o percentual de proficientes e médias das unidades UNIGRANRIO comparadas com o grupo Afya (unidades que eram identificadas no portal do INEP).</p>
+<p>Chama a atenção as notas dos quartanistas, que foram melhores na UNIGRANRIO Caxias do que nas demais unidades; ao contrário do resultado dos concluíntes.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="tabwid"><style>.cl-40b461f8{}.cl-40ae2e78{font-family:'Arial';font-size:11pt;font-weight:normal;font-style:normal;text-decoration:none;color:rgba(0, 0, 0, 1.00);background-color:transparent;}.cl-40b0446a{margin:0;text-align:left;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:5pt;padding-top:5pt;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-40b04474{margin:0;text-align:right;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:5pt;padding-top:5pt;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-40b065da{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 1.5pt solid rgba(102, 102, 102, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-40b065e4{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 1.5pt solid rgba(102, 102, 102, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-40b065e5{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-40b065e6{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-40b065ee{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-40b065ef{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}</style><table data-quarto-disable-processing="true" class="cl-40b461f8"><thead><tr style="overflow-wrap:break-word;"><th class="cl-40b065da"><p class="cl-40b0446a"><span class="cl-40ae2e78">instituicao</span></p></th><th class="cl-40b065da"><p class="cl-40b0446a"><span class="cl-40ae2e78">periodo_aluno</span></p></th><th class="cl-40b065e4"><p class="cl-40b04474"><span class="cl-40ae2e78">N</span></p></th><th class="cl-40b065e4"><p class="cl-40b04474"><span class="cl-40ae2e78">n_proficiente</span></p></th><th class="cl-40b065e4"><p class="cl-40b04474"><span class="cl-40ae2e78">perc_proficiente</span></p></th><th class="cl-40b065e4"><p class="cl-40b04474"><span class="cl-40ae2e78">Media_geral</span></p></th><th class="cl-40b065e4"><p class="cl-40b04474"><span class="cl-40ae2e78">Min_geral</span></p></th><th class="cl-40b065e4"><p class="cl-40b04474"><span class="cl-40ae2e78">Max_geral</span></p></th></tr></thead><tbody><tr style="overflow-wrap:break-word;"><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">Demais Afya</span></p></td><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">Concluinte</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">2,050</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">1,318</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">64.3</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">63.8</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">34.6</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">100.0</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">Demais Afya</span></p></td><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">Quartanista</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">1,670</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">316</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">18.9</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">52.4</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">25.7</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">83.3</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">UNIGRANRIO Barra</span></p></td><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">Concluinte</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">79</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">51</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">64.6</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">63.9</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">36.5</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">90.1</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">UNIGRANRIO Barra</span></p></td><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">Quartanista</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">40</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">6</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">15.0</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">53.2</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">44.5</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">76.3</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">UNIGRANRIO Caxias</span></p></td><td class="cl-40b065e5"><p class="cl-40b0446a"><span class="cl-40ae2e78">Concluinte</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">141</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">55</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">39.0</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">57.3</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">33.7</span></p></td><td class="cl-40b065e6"><p class="cl-40b04474"><span class="cl-40ae2e78">79.7</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-40b065ee"><p class="cl-40b0446a"><span class="cl-40ae2e78">UNIGRANRIO Caxias</span></p></td><td class="cl-40b065ee"><p class="cl-40b0446a"><span class="cl-40ae2e78">Quartanista</span></p></td><td class="cl-40b065ef"><p class="cl-40b04474"><span class="cl-40ae2e78">76</span></p></td><td class="cl-40b065ef"><p class="cl-40b04474"><span class="cl-40ae2e78">17</span></p></td><td class="cl-40b065ef"><p class="cl-40b04474"><span class="cl-40ae2e78">22.4</span></p></td><td class="cl-40b065ef"><p class="cl-40b04474"><span class="cl-40ae2e78">54.1</span></p></td><td class="cl-40b065ef"><p class="cl-40b04474"><span class="cl-40ae2e78">32.8</span></p></td><td class="cl-40b065ef"><p class="cl-40b04474"><span class="cl-40ae2e78">75.3</span></p></td></tr></tbody></table></div>
+</div>
+</div>
+</section>
+<section id="gráfico-de-caixas" class="level3">
+<h3 class="anchored" data-anchor-id="gráfico-de-caixas">Gráfico de caixas</h3>
+<p>No gráfico abaixo visualizamos a mediana de cada grupo de acordo com seu período e IES.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Relatorio_enamed_Unigranrio_files/figure-html/mediana_afya-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="gráfico-de-densidade" class="level3">
+<h3 class="anchored" data-anchor-id="gráfico-de-densidade">Gráfico de densidade</h3>
+<p>No gráfico abaixo, verificamos que entres os conluíntes, as notas gerais da UNIGRANRIO Caxias ficaram concentradas em um patamar abaixo das demais, enquanto que entre os quartanistas, a UNIGRANRIO Caxias apresentou distribuição de semelhantes às demais unidades da Afya.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Relatorio_enamed_Unigranrio_files/figure-html/densidade_afya-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="comparação-com-outras-instituições-do-rio-de-janeiro" class="level2">
+<h2 class="anchored" data-anchor-id="comparação-com-outras-instituições-do-rio-de-janeiro">Comparação com outras instituições do Rio de Janeiro</h2>
+<section id="tabela-de-percentual-de-proficientes-e-médias-das-notas-gerais-por-período-do-aluno-e-instituição-1" class="level3">
+<h3 class="anchored" data-anchor-id="tabela-de-percentual-de-proficientes-e-médias-das-notas-gerais-por-período-do-aluno-e-instituição-1">Tabela de percentual de proficientes e médias das notas gerais por período do aluno e instituição</h3>
+<p>Quando comparadas com as demais instituições do estado do Rio de Janeiro, as unidades da UNIGRANRIO apresentaram desempenho abaixo das demais instituições privadas do estado, considerando tanto concluíntes e quanto quartanistas.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="tabwid"><style>.cl-4132430c{}.cl-412d1e90{font-family:'Arial';font-size:11pt;font-weight:normal;font-style:normal;text-decoration:none;color:rgba(0, 0, 0, 1.00);background-color:transparent;}.cl-412f228a{margin:0;text-align:left;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:5pt;padding-top:5pt;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-412f2294{margin:0;text-align:right;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:5pt;padding-top:5pt;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-412f410c{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 1.5pt solid rgba(102, 102, 102, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-412f4116{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 1.5pt solid rgba(102, 102, 102, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-412f4117{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-412f4118{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-412f4120{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-412f4121{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}</style><table data-quarto-disable-processing="true" class="cl-4132430c"><thead><tr style="overflow-wrap:break-word;"><th class="cl-412f410c"><p class="cl-412f228a"><span class="cl-412d1e90">instituicao</span></p></th><th class="cl-412f410c"><p class="cl-412f228a"><span class="cl-412d1e90">periodo_aluno</span></p></th><th class="cl-412f4116"><p class="cl-412f2294"><span class="cl-412d1e90">N</span></p></th><th class="cl-412f4116"><p class="cl-412f2294"><span class="cl-412d1e90">n_proficiente</span></p></th><th class="cl-412f4116"><p class="cl-412f2294"><span class="cl-412d1e90">perc_proficiente</span></p></th><th class="cl-412f4116"><p class="cl-412f2294"><span class="cl-412d1e90">Media_geral</span></p></th><th class="cl-412f4116"><p class="cl-412f2294"><span class="cl-412d1e90">Min_geral</span></p></th><th class="cl-412f4116"><p class="cl-412f2294"><span class="cl-412d1e90">Max_geral</span></p></th></tr></thead><tbody><tr style="overflow-wrap:break-word;"><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">Demais Rio</span></p></td><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">Concluinte</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">1,724</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">1,255</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">72.8</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">67.1</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">34.6</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">100.0</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">Demais Rio</span></p></td><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">Quartanista</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">1,741</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">431</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">24.8</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">54.2</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">30.8</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">82.1</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">UNIGRANRIO Barra</span></p></td><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">Concluinte</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">79</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">51</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">64.6</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">63.9</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">36.5</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">90.1</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">UNIGRANRIO Barra</span></p></td><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">Quartanista</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">40</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">6</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">15.0</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">53.2</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">44.5</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">76.3</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">UNIGRANRIO Caxias</span></p></td><td class="cl-412f4117"><p class="cl-412f228a"><span class="cl-412d1e90">Concluinte</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">141</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">55</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">39.0</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">57.3</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">33.7</span></p></td><td class="cl-412f4118"><p class="cl-412f2294"><span class="cl-412d1e90">79.7</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-412f4120"><p class="cl-412f228a"><span class="cl-412d1e90">UNIGRANRIO Caxias</span></p></td><td class="cl-412f4120"><p class="cl-412f228a"><span class="cl-412d1e90">Quartanista</span></p></td><td class="cl-412f4121"><p class="cl-412f2294"><span class="cl-412d1e90">76</span></p></td><td class="cl-412f4121"><p class="cl-412f2294"><span class="cl-412d1e90">17</span></p></td><td class="cl-412f4121"><p class="cl-412f2294"><span class="cl-412d1e90">22.4</span></p></td><td class="cl-412f4121"><p class="cl-412f2294"><span class="cl-412d1e90">54.1</span></p></td><td class="cl-412f4121"><p class="cl-412f2294"><span class="cl-412d1e90">32.8</span></p></td><td class="cl-412f4121"><p class="cl-412f2294"><span class="cl-412d1e90">75.3</span></p></td></tr></tbody></table></div>
+</div>
+</div>
+</section>
+<section id="gráfico-de-caixas-1" class="level3">
+<h3 class="anchored" data-anchor-id="gráfico-de-caixas-1">Gráfico de caixas</h3>
+<p>No gráfico notamos que a UNIGRANRIO Caxias manteve a mediana geral dos quartanistas nos níveis das demais IES do Rio de Janeiro.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Relatorio_enamed_Unigranrio_files/figure-html/mediana_rio-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="gráfico-de-densidade-1" class="level3">
+<h3 class="anchored" data-anchor-id="gráfico-de-densidade-1">Gráfico de densidade</h3>
+<p>Gráfico apresentando a concentração das notas gerais por instituição, considerando o período do aluno.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Relatorio_enamed_Unigranrio_files/figure-html/desindade_rio-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="comparação-com-outras-instituições-privadas-do-rio-de-janeiro" class="level2">
+<h2 class="anchored" data-anchor-id="comparação-com-outras-instituições-privadas-do-rio-de-janeiro">Comparação com outras instituições privadas do Rio de Janeiro</h2>
+<section id="tabela-de-percentual-de-proficientes-e-médias-das-notas-gerais-por-período-do-aluno-e-instituição-2" class="level3">
+<h3 class="anchored" data-anchor-id="tabela-de-percentual-de-proficientes-e-médias-das-notas-gerais-por-período-do-aluno-e-instituição-2">Tabela de percentual de proficientes e médias das notas gerais por período do aluno e instituição</h3>
+<p>Na tabela abaixo, foram excluídas as universidades públicas do Rio de Janeiro, como UFRJ, UERJ, UNIRIO e UFF. A UNIGRANRIO Caxias manteve a mediana geral dos quartanistas nos níveis das demais IES privadas do Rio de Janeiro.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="tabwid"><style>.cl-41850a06{}.cl-417ff2c8{font-family:'Arial';font-size:11pt;font-weight:normal;font-style:normal;text-decoration:none;color:rgba(0, 0, 0, 1.00);background-color:transparent;}.cl-4181bfa4{margin:0;text-align:left;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:5pt;padding-top:5pt;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-4181bfae{margin:0;text-align:right;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);padding-bottom:5pt;padding-top:5pt;padding-left:5pt;padding-right:5pt;line-height: 1;background-color:transparent;}.cl-4181df7a{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 1.5pt solid rgba(102, 102, 102, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-4181df7b{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 1.5pt solid rgba(102, 102, 102, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-4181df7c{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-4181df84{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 0 solid rgba(0, 0, 0, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-4181df85{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}.cl-4181df86{width:0.75in;background-color:transparent;vertical-align: middle;border-bottom: 1.5pt solid rgba(102, 102, 102, 1.00);border-top: 0 solid rgba(0, 0, 0, 1.00);border-left: 0 solid rgba(0, 0, 0, 1.00);border-right: 0 solid rgba(0, 0, 0, 1.00);margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;}</style><table data-quarto-disable-processing="true" class="cl-41850a06"><thead><tr style="overflow-wrap:break-word;"><th class="cl-4181df7a"><p class="cl-4181bfa4"><span class="cl-417ff2c8">instituicao</span></p></th><th class="cl-4181df7a"><p class="cl-4181bfa4"><span class="cl-417ff2c8">periodo_aluno</span></p></th><th class="cl-4181df7b"><p class="cl-4181bfae"><span class="cl-417ff2c8">N</span></p></th><th class="cl-4181df7b"><p class="cl-4181bfae"><span class="cl-417ff2c8">n_proficiente</span></p></th><th class="cl-4181df7b"><p class="cl-4181bfae"><span class="cl-417ff2c8">perc_proficiente</span></p></th><th class="cl-4181df7b"><p class="cl-4181bfae"><span class="cl-417ff2c8">Media_geral</span></p></th><th class="cl-4181df7b"><p class="cl-4181bfae"><span class="cl-417ff2c8">Min_geral</span></p></th><th class="cl-4181df7b"><p class="cl-4181bfae"><span class="cl-417ff2c8">Max_geral</span></p></th></tr></thead><tbody><tr style="overflow-wrap:break-word;"><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">Demais Rio_privadas</span></p></td><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">Concluinte</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">1,402</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">959</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">68.4</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">65.4</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">34.6</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">100.0</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">Demais Rio_privadas</span></p></td><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">Quartanista</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">1,441</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">307</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">21.3</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">53.4</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">30.8</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">75.3</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">UNIGRANRIO Barra</span></p></td><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">Concluinte</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">79</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">51</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">64.6</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">63.9</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">36.5</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">90.1</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">UNIGRANRIO Barra</span></p></td><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">Quartanista</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">40</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">6</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">15.0</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">53.2</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">44.5</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">76.3</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">UNIGRANRIO Caxias</span></p></td><td class="cl-4181df7c"><p class="cl-4181bfa4"><span class="cl-417ff2c8">Concluinte</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">141</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">55</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">39.0</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">57.3</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">33.7</span></p></td><td class="cl-4181df84"><p class="cl-4181bfae"><span class="cl-417ff2c8">79.7</span></p></td></tr><tr style="overflow-wrap:break-word;"><td class="cl-4181df85"><p class="cl-4181bfa4"><span class="cl-417ff2c8">UNIGRANRIO Caxias</span></p></td><td class="cl-4181df85"><p class="cl-4181bfa4"><span class="cl-417ff2c8">Quartanista</span></p></td><td class="cl-4181df86"><p class="cl-4181bfae"><span class="cl-417ff2c8">76</span></p></td><td class="cl-4181df86"><p class="cl-4181bfae"><span class="cl-417ff2c8">17</span></p></td><td class="cl-4181df86"><p class="cl-4181bfae"><span class="cl-417ff2c8">22.4</span></p></td><td class="cl-4181df86"><p class="cl-4181bfae"><span class="cl-417ff2c8">54.1</span></p></td><td class="cl-4181df86"><p class="cl-4181bfae"><span class="cl-417ff2c8">32.8</span></p></td><td class="cl-4181df86"><p class="cl-4181bfae"><span class="cl-417ff2c8">75.3</span></p></td></tr></tbody></table></div>
+</div>
+</div>
+</section>
+<section id="gráfico-de-caixas-2" class="level3">
+<h3 class="anchored" data-anchor-id="gráfico-de-caixas-2">Gráfico de caixas</h3>
+<p>A mediana dos quartanistas da UNIGRANRIO Caxias foi ligeiramente maior do que as demais IES privadas.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Relatorio_enamed_Unigranrio_files/figure-html/mediana_rio_privadas-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="gráfico-de-densidade-2" class="level3">
+<h3 class="anchored" data-anchor-id="gráfico-de-densidade-2">Gráfico de densidade</h3>
+<p>Quando retiramos as universidades públicas, a distribuição das notas dos quartanistas da UNIGRANRIO Caxias praticamente se sobrepõe às demais IES privadas do Rio de Janeiro.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Relatorio_enamed_Unigranrio_files/figure-html/densidade_rio_privadas-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="observações-relevantes" class="level2">
+<h2 class="anchored" data-anchor-id="observações-relevantes">Observações relevantes</h2>
+<p>Os dados e gráficos foram obtidos com informações publicadas pelo INEP, considerando apenas os alunos que obtiveram nota geral maior ou igual a zero. Alguns dados podem não corresponder à realidade, pois nem todos os cursos foram divulgados.</p>
+<p>Outro fato é que o INEP separou as informações em várias tabelas, com finalidade de se adequar à Lei Geral de Proteção de Dados (LGPD), o que dificulta a análise completa e associação com outras variáveis.</p>
+</section>
+<section id="conclusão" class="level2">
+<h2 class="anchored" data-anchor-id="conclusão">Conclusão</h2>
+<p>Como há diferenças entre as matrizes nos campi da UNIGRANRIO, as duas populações (concluintes e quartanistas) que fizeram a prova são diferentes e têm conteúdos diferentes. Portanto, o resultado atual não deve ser extrapolado para o futuro.</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
