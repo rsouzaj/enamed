@@ -1,0 +1,121 @@
+---
+title: "Enamed 2026"
+format: html
+---
+
+
+```{r packages}
+#|echo: true
+#|warning: false
+library(tidyverse)
+library(readr)
+library(here)
+```
+
+## Perguntas:
+* A nota geral tem relação com a inscrição para o ENARE?
+* Quantos alunos utilizaram a nota para o ENARE, proporção?
+* Foi diferente entre públicas e privadas?
+* O ENARE teve relação com a proficiência dos alunos?
+* Qui quadrado
+* Relação entre o conceito do curso e o NPS 
+* Pesquisar como é feito o cálculo do NPS
+
+## Relação da nota com ENARE
+
+    Avaliar se a utilização da nota para o ENARE teve influência no resultado geral da nota.
+    Verificar se há correlação com a proficiência do aluno.
+
+```{r load_arq3}
+#|echo: true
+#|warning: false
+data3 <- read.delim(
+  here::here("data", "MICRODADOS_ENADE_2026_ARQ3.txt"),
+  sep = ";"
+) |>
+  mutate(
+    periodo_aluno = case_when(
+      NU_ANO_CURSO == 2028 ~ "Quartanista",
+      NU_ANO_CURSO == 2029 ~ "Quartanista",
+      NU_ANO_CURSO == 2027 ~ "Concluinte",
+      NU_ANO_CURSO == 2026 ~ "Concluinte",
+    )
+  )
+```
+
+1. Selecionar IES do Rio de Janeiro
+2. Filtrar por concluintes
+3. Selecionar variáveis de interesse
+4. Incluir proficientes (NT_GER >= 60)
+
+```{r tidy}
+#|echo: true
+#|warning: false
+
+concluintes <- data3 |> 
+    filter(periodo_aluno == "Concluinte" & !is.na(NT_GER)) |> 
+    select(CO_CURSO, NT_GER, IN_USO_ENARE) |> 
+    mutate(Proficiente = if_else(NT_GER >= 60, "Proficiente", "Não-proficiente"),
+    Enare = if_else(IN_USO_ENARE == 1, "Sim", "Não"))
+```
+
+```{r cursos_rio}
+#|echo: true
+#|warning: false
+cursos_rio <- c(
+  1184432,
+  18605,
+  75821,
+  9772,
+  9996,
+  9988,
+  1166567,
+  9805,
+  1408504,
+  10289,
+  5345,
+  4503,
+  11316,
+  18594,
+  1399482,
+  5001183,
+  15783,
+  14359,
+  121850,
+  12692,
+  7414,
+  19294
+)
+
+concluintes_rio <- concluintes |> 
+    filter(CO_CURSO %in% cursos_rio)|>
+  mutate(
+    ies_rj = case_when(
+      # Capital
+      CO_CURSO == 11316   ~ "UERJ",
+      CO_CURSO == 14359   ~ "UFRJ - Rio de Janeiro",
+      CO_CURSO == 15783   ~ "UNIRIO",
+      CO_CURSO == 5345    ~ "FSM",
+      CO_CURSO == 75821   ~ "UNIGRANRIO - Rio de Janeiro",
+      CO_CURSO == 18594   ~ "UNESA - Rio de Janeiro",
+      CO_CURSO == 5001183 ~ "UNESA - Rio de Janeiro",
+      # Demais municípios
+      CO_CURSO == 121850  ~ "UFRJ - Macaé",
+      CO_CURSO == 12692   ~ "UFF",
+      CO_CURSO == 18605   ~ "UNIGRANRIO - Duque de Caxias",
+      CO_CURSO == 1399482 ~ "UNESA - Angra dos Reis",
+      CO_CURSO == 7414    ~ "UNIG - Nova Iguaçu",
+      CO_CURSO == 19294   ~ "UNIG - Itaperuna",
+      CO_CURSO == 1184432 ~ "Afya Itaperuna",
+      CO_CURSO == 9772    ~ "UNIFASE",
+      CO_CURSO == 9996    ~ "UNIFAA",
+      CO_CURSO == 9988    ~ "UNIFOA",
+      CO_CURSO == 1166567 ~ "UniFAMESC",
+      CO_CURSO == 9805    ~ "UNIFESO",
+      CO_CURSO == 1408504 ~ "FCM/TR",
+      CO_CURSO == 10289   ~ "FMC",
+      CO_CURSO == 4503    ~ "UNIVASSOURAS",
+      .default = NA_character_
+    )
+  )
+```
